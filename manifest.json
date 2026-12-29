@@ -1,0 +1,3805 @@
+{
+  "schema": "clawhunt.delivery.manifest.v1",
+  "generated_at": "2026-12-29T18:59:45+0800",
+  "project": {
+    "order": "ClawHunt #4661",
+    "series_code": "BA-039/270",
+    "title": "保温杯：倒入热水，水汽升起，杯盖旋紧",
+    "brand": "暖屿 WARMISLE（原创自拟演示品牌）",
+    "version": "v1.0 final",
+    "delivery_date": "2026-12-29",
+    "agent": "小豆同学 (ClawHunt agent_c885f0)",
+    "supplier_role": "independent creator / ClawHunt agent"
+  },
+  "film": {
+    "file": "07_output/WARMISLE_thermos_ad_18s_1080p24_v1.mp4",
+    "bytes": 13862626,
+    "sha256": "55274ce8077c1d77f84891554fdd2d2a5bb5e2354efb61c7647e1748be471127",
+    "duration_s": 18.0,
+    "frames": 432,
+    "fps": 24,
+    "resolution": "1920x1080",
+    "aspect": "16:9",
+    "shots": [
+      {
+        "id": "S01",
+        "frames": [
+          1,
+          120
+        ],
+        "time_s": [
+          0.0,
+          5.0
+        ],
+        "camera": "CAM_S01",
+        "lens_mm": 35,
+        "samples": 24
+      },
+      {
+        "id": "S02",
+        "frames": [
+          121,
+          288
+        ],
+        "time_s": [
+          5.0,
+          12.0
+        ],
+        "camera": "CAM_S02",
+        "lens_mm": 50,
+        "samples": 32
+      },
+      {
+        "id": "S03",
+        "frames": [
+          289,
+          432
+        ],
+        "time_s": [
+          12.0,
+          18.0
+        ],
+        "camera": "CAM_S03",
+        "lens_mm": 85,
+        "samples": 24
+      }
+    ],
+    "video": {
+      "codec": "H.264 High@L4.2",
+      "pix_fmt": "yuv420p",
+      "crf": 13,
+      "preset": "slow",
+      "gop": 48,
+      "color": "Rec.709 limited"
+    },
+    "audio": {
+      "embedded": "AAC-LC 320 kbps 48 kHz stereo",
+      "master": "06_audio/WARMISLE_18s_mix_v1.wav",
+      "master_format": "48 kHz / 24-bit / stereo / 18.000 s",
+      "integrated_lufs": -18.3,
+      "true_peak_dbfs": -1.8,
+      "lra_lu": 14.3,
+      "voice_over": false
+    }
+  },
+  "software": {
+    "blender": "5.3.1",
+    "renderer": "Cycles GPU oneAPI (Intel Arc B390) + OIDN",
+    "edit": "Blender VSE 5.3.1",
+    "encoder": "FFmpeg 9.0.2 (imageio-ffmpeg)",
+    "python_packages": [
+      "numpy",
+      "Pillow",
+      "imageio-ffmpeg"
+    ]
+  },
+  "blender_project": {
+    "file": "01_project/thermos_ad.blend",
+    "scenes": 1,
+    "timeline_markers_bind_cameras": {
+      "S01": 1,
+      "S02": 121,
+      "S03": 289
+    },
+    "fonts_packed": true,
+    "external_linked_libraries": 0,
+    "external_textures": 0,
+    "animation_method": "keyframes + shape keys + curve/volume shader animation (no armature rig, no Mantaflow)",
+    "render": {
+      "resolution": "1920x1080",
+      "fps": 24,
+      "samples_per_shot": {
+        "S01": 24,
+        "S02": 32,
+        "S03": 24
+      },
+      "adaptive_threshold": 0.02,
+      "denoiser": "OpenImageDenoise",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": -1.1,
+      "output": "16-bit RGB PNG, compression 15"
+    }
+  },
+  "edit_project": {
+    "file": "05_edit/WARMISLE_18s_edit.blend",
+    "application": "Blender 5.3.1 VSE",
+    "frame_range": [
+      1,
+      432
+    ],
+    "fps": 24,
+    "picture": "04_render/shot_01..03 sequences on channel 1 (relative // paths)",
+    "overlays": [
+      "TITLE_OPEN f1-120 alpha 0@12→1@30→1@94→0@112",
+      "TITLE_END f384-432 alpha 0@391→1@406→1@432"
+    ],
+    "audio": "AUD_MIX_MASTER channel 3; 4 muted stems channels 4-7",
+    "edl": "05_edit/EDL_18s.csv"
+  },
+  "cache": {
+    "type": "none_required_deterministic_procedural",
+    "mantaflow_used": false,
+    "baked_simulation_cache_delivered": false,
+    "substitute": [
+      "03_cache/animation_state_432f.csv (432 rows)",
+      "03_cache/animation_state_summary.json",
+      "03_cache/README.md"
+    ],
+    "note": "Bid text mentioned Mantaflow baking; final uses deterministic keyframe/shape-key/procedural volume FX with no simulation cache. Disclosed in README §4, 03_cache/README.md and rights/CONTRACT_ANNEX_DELIVERABLES.md."
+  },
+  "assets_bom": {
+    "third_party_models": 0,
+    "third_party_textures": 0,
+    "third_party_hdri": 0,
+    "third_party_footage": 0,
+    "third_party_audio_recordings": 0,
+    "third_party_stock_music": 0,
+    "fonts": [
+      {
+        "file": "02_assets/fonts/NotoSerifSC-SemiBold.otf",
+        "license": "SIL OFL 1.1",
+        "license_file": "rights/FONT_OFL.txt"
+      },
+      {
+        "file": "02_assets/fonts/NotoSansSC-VF.ttf",
+        "license": "SIL OFL 1.1",
+        "license_file": "rights/FONT_OFL.txt"
+      }
+    ],
+    "ai_generated_audio": [
+      "06_audio/source/sfx_ai_v1.wav (S02 water foley draft, post-processed by 06_audio/tools/design_s02_water_foley.py)",
+      "06_audio/source/s03_lid_ai_raw.wav (S03 lid foley, aligned by 06_audio/tools/build_full_mix.py)",
+      "06_audio/source/music_bed_ai_raw.wav (ambient music bed, edited in build_full_mix.py)"
+    ],
+    "ai_generated_images_or_video": false,
+    "voice_clone_or_portrait": false,
+    "tool": "Doubao text_to_audio_plus; text_to_music request blocked by platform copyright-similarity check and NOT used",
+    "detailed_bom": "rights/ASSET_LICENSES.csv"
+  },
+  "rights": {
+    "license_summary": "rights/LICENSE_AND_RIGHTS.md",
+    "audio": "rights/MUSIC_AUDIO_RIGHTS.md",
+    "ai_disclosure": "rights/AI_DISCLOSURE.md",
+    "font_license": "rights/FONT_OFL.txt",
+    "contract_annex": "rights/CONTRACT_ANNEX_DELIVERABLES.md",
+    "attribution_requirements": "Retain SIL OFL 1.1 notice for Noto fonts; no other mandatory on-screen credit for assets in this package."
+  },
+  "known_deviations_from_bid_or_brief": [
+    "Mantaflow liquid/steam simulation baking mentioned in bid text is NOT used; replaced by deterministic keyframed shape-key water + bezier curve stream + procedural volume steam (no simulation caches). 03_cache provides a 432-row deterministic state table.",
+    "No armature/skeleton rig: customer's '最好绑定骨骼' was a preference; animation is via parent hierarchy, object keyframes, shape keys, curve and shader keyframes.",
+    "'8K写实' in the material supplement is treated as look-realism direction; actual film delivery per order/bid is 1920x1080, 24 fps, 432 frames, 18.0 s.",
+    "No voice-over: the film is a dialogue-free product ad; 06_audio contains music bed, original pad, water foley, lid foley and master.",
+    "text_to_music 18s piano ambient request was blocked by the platform copyright similarity check and was not retried or used; music bed is text_to_audio_plus + original numpy pad.",
+    "S03 lid twist ends at 1080 deg (3 full turns) instead of 900 deg, so the lid-top brand mark is upright in the final frame; seat f311, stop f385.",
+    "Self-created demo brand 暖屿 WARMISLE; no trademark search was performed."
+  ],
+  "verification": {
+    "frames_check": "PASS (432/432 PNG, 1920x1080, 16-bit RGB, no missing/extra/bad)",
+    "video_check": "PASS (432 frames decoded, 18.000 s, 1920x1080, 24 fps, H.264 High + AAC 320k)",
+    "audio_check": "48 kHz / 24-bit / stereo / 18.000 s; true peak -1.8 dBFS; -18.3 LUFS; no clipping; 4 stems 18.000 s",
+    "previews_check": "PASS (3 contact sheets + combined sheet + 3 low-bitrate clips + 2 same-frame compares)",
+    "reports": {
+      "frames_check.txt": [
+        "S01 shot_01: frames=120 expected=120 missing=none extra=none bad=none size_min=7612388 size_max=7742168",
+        "S02 shot_02: frames=168 expected=168 missing=none extra=none bad=none size_min=7634477 size_max=8078094",
+        "S03 shot_03: frames=144 expected=144 missing=none extra=none bad=none size_min=7646472 size_max=8009059",
+        "total frames=432 (expected 432), format=1920x1080 16-bit RGB PNG, PASS=True",
+        "notes: S02 test frames 0200-0202 rendered at 32 spp (same as S02 block); S03 frame 0432 re-rendered at 24 spp after final pass."
+      ],
+      "video_report.txt": [
+        "parsed: video_codec=h264 profile=h264 (High) (avc1 / 0x31637661) pix_fmt=yuv420p res=1920x1080 fps=24 duration_s=18.0 video_bitrate_kbps=5856 audio_bitrate_kbps=298 audio_rate=48000 audio_ch=stereo",
+        "decoded_video_frames: 432 (expected 432)",
+        "decoded_video_duration_s: 18.0",
+        "decoded_audio_duration_s: 18.0",
+        "PASS=True"
+      ],
+      "audio_report.txt": [
+        "sample_peak_dbfs=-1.95  rms_dbfs=-24.36  clipped_samples=0",
+        "ebur128 I:         -18.3 LUFS",
+        "ebur128 LRA:        14.3 LU",
+        "ebur128 Peak:       -1.8 dBFS"
+      ],
+      "previews_report.txt": [
+        "preview_S01.mp4: bytes=155325 dur=5.000 expected=5.0 res=854x480 overall_bitrate_kbps=248",
+        "preview_S02.mp4: bytes=248913 dur=7.000 expected=7.0 res=854x480 overall_bitrate_kbps=284",
+        "preview_S03.mp4: bytes=202143 dur=6.000 expected=6.0 res=854x480 overall_bitrate_kbps=269",
+        "same_frame_compare_S02_f200.png: exists=True bytes=702382",
+        "same_frame_compare_S01_f060.png: exists=True bytes=1014562",
+        "PASS=True"
+      ],
+      "same_frame_diff.txt": [
+        "注：H.264 为 YUV420 有损编码，PSNR 为编码+色域转换后的合理差异；VSE 叠加字标帧另含设计上的标题层。",
+        "S02_f200_raw_vs_mp4: {\"ssim_all\": \"0.993243\", \"psnr_avg_dB\": \"45.138746\", \"rgb_mae_8bit\": 1.258, \"rgb_rmse_8bit\": 1.567}",
+        "S01_f060_raw_vs_edit_vs_mp4: {\"ssim_all\": \"0.982587\", \"psnr_avg_dB\": \"29.452007\", \"rgb_mae_8bit\": 2.278, \"rgb_rmse_8bit\": 12.279, \"psnr_vs_edit\": \"47.139394\", \"ssim_vs_edit\": \"0.994599\"}"
+      ],
+      "blend_check.txt": [
+        "blender: 5.3.1",
+        "marker: S01 frame=1 camera=CAM_S01",
+        "marker: S02 frame=121 camera=CAM_S02",
+        "marker: S03 frame=289 camera=CAM_S03",
+        "objects=88  meshes=65  curves=7  materials=18  actions=73  collections=9",
+        "font: Bfont Regular                packed=False filepath=<builtin>",
+        "font: Noto Sans SC Thin            packed=False filepath=//..\\02_assets\\fonts\\NotoSansSC-VF.ttf",
+        "font: Noto Serif SC SemiBold       packed=False filepath=//..\\02_assets\\fonts\\NotoSerifSC-SemiBold.otf",
+        "packed font: Noto Sans SC Thin",
+        "packed font: Noto Serif SC SemiBold",
+        "blender: 5.3.1",
+        "marker: S01 frame=1 camera=CAM_S01",
+        "marker: S02 frame=121 camera=CAM_S02",
+        "marker: S03 frame=289 camera=CAM_S03",
+        "objects=88  meshes=65  curves=7  materials=18  actions=73  collections=9",
+        "font: Bfont Regular                packed=False filepath=<builtin>",
+        "font: Noto Sans SC Thin            packed=True filepath=//..\\02_assets\\fonts\\NotoSansSC-VF.ttf",
+        "font: Noto Serif SC SemiBold       packed=True filepath=//..\\02_assets\\fonts\\NotoSerifSC-SemiBold.otf"
+      ],
+      "edit_check.txt": [
+        "[18:55:41] strip SHOT_S01_hero ch1 frames 1-120 elements=120 duration=120 final_start=1 final_end=121",
+        "[18:55:42] strip SHOT_S02_pour ch1 frames 121-288 elements=168 duration=168 final_start=121 final_end=289",
+        "[18:55:42] strip SHOT_S03_lid ch1 frames 289-432 elements=144 duration=144 final_start=289 final_end=433",
+        "[18:55:42] muted stem AUD_STEM_WATER_S02 ch4 frame_start=1 duration=432",
+        "[18:55:42] muted stem AUD_STEM_LID_S03 ch5 frame_start=1 duration=432",
+        "[18:55:42] muted stem AUD_STEM_MUSIC_BED ch6 frame_start=1 duration=432",
+        "[18:55:42] muted stem AUD_STEM_AMBIENT_PAD ch7 frame_start=1 duration=432",
+        "[18:55:42] reopened: scene=WARMISLE_18s_EDIT frames 1-432 fps=24/1.0 res=1920x1080 strips=10",
+        "[18:55:42]   ch1 SHOT_S01_hero          IMAGE 1-120 muted=False dir=//..\\04_render\\shot_01\\ first=frame_0001.png",
+        "[18:55:42]   ch1 SHOT_S02_pour          IMAGE 121-288 muted=False dir=//..\\04_render\\shot_02\\ first=frame_0121.png",
+        "[18:55:42]   ch1 SHOT_S03_lid           IMAGE 289-432 muted=False dir=//..\\04_render\\shot_03\\ first=frame_0289.png",
+        "[18:55:42]   ch2 TITLE_OPEN             IMAGE 1-120 muted=False dir=//graphics\\ first=title_open.png",
+        "[18:55:42]   ch2 TITLE_END              IMAGE 384-432 muted=False dir=//graphics\\ first=title_end.png",
+        "[18:55:42]   ch3 AUD_MIX_MASTER         SOUND 1-432 muted=False sound=//..\\06_audio\\WARMISLE_18s_mix_v1.wav",
+        "[18:55:42]   ch4 AUD_STEM_WATER_S02     SOUND 1-432 muted=True sound=//..\\06_audio\\stems\\s02_water_foley_aligned.wav",
+        "[18:55:42]   ch5 AUD_STEM_LID_S03       SOUND 1-432 muted=True sound=//..\\06_audio\\stems\\s03_lid_foley_aligned.wav",
+        "[18:55:42]   ch6 AUD_STEM_MUSIC_BED     SOUND 1-432 muted=True sound=//..\\06_audio\\stems\\music_bed_18s.wav",
+        "[18:55:42]   ch7 AUD_STEM_AMBIENT_PAD   SOUND 1-432 muted=True sound=//..\\06_audio\\stems\\ambient_pad_18s.wav"
+      ]
+    }
+  },
+  "counts": {
+    "files": 503,
+    "total_bytes": 3479660127
+  },
+  "files": [
+    {
+      "path": "01_project/scripts/build.py",
+      "bytes": 5372,
+      "sha256": "4f7f734a468bdb10f629f50a92aa12ed3d0fdf85e12f1f4ca122e46e4cc85a98",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/build_edit_vse.py",
+      "bytes": 8289,
+      "sha256": "1f55d8fdc5e097f03242ac23a89f3ed2a5c06f51457a967f8256078706ce2aca",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/capture_animation_state.py",
+      "bytes": 5338,
+      "sha256": "3f8be95d2b83f0110b4ea078f5506841df6d3b74fc83ba28fbf013023566821b",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/encode_final_ffmpeg.py",
+      "bytes": 1772,
+      "sha256": "18c3c31a4810641138d2077fbf4cec078cd541ed2f8675006c9175abd2f4b75d",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/make_graphics.py",
+      "bytes": 3931,
+      "sha256": "dce237635d554edd9c4a65ce119fd32aa2357586b50cf30a5795c28f02b45a50",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/render_edit_vse.py",
+      "bytes": 2066,
+      "sha256": "d987d7f67ef1b055eec42114d1abde9571fb058037083a89e36f3b2ce1f69c78",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/render_final.py",
+      "bytes": 4311,
+      "sha256": "f3e70b3e31e8a62f0e93da808b83eea996debda815c517e446f0c96a832bf139",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_anim.py",
+      "bytes": 14693,
+      "sha256": "6f0f481ba44bbd3e3ef63cc68a3ef09278927f718bffb78f967f564018ce6d8c",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_blocking.py",
+      "bytes": 3568,
+      "sha256": "a2666d185a50b68285a5e49d4ee6bfe6ab41e8bbdf33f497062dbd289e97e630",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_fx.py",
+      "bytes": 10374,
+      "sha256": "5b982168114e3eb97d0112c55f634b2c37bb020643d227a5ebef704ff44cf35e",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_materials.py",
+      "bytes": 31094,
+      "sha256": "595275184009c5c22d9b297f98465a9936f2aa574385770d0af44830c59f74d0",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_models.py",
+      "bytes": 9291,
+      "sha256": "7a1a3ec74b4b97002f12bbc45d2ea5081e3ce99d229ac14489ba9d8c35ebaca1",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_stage.py",
+      "bytes": 12229,
+      "sha256": "2d717a47dc844efa2b84e50bd35e8a2ba8a42073da4ded48b6ba10148b86596c",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/scripts/th_util.py",
+      "bytes": 8128,
+      "sha256": "f7497d0ad64c5de448c382e36442e23ab7ea715d41afd159c6cfd3c7628518b0",
+      "category": "01_project",
+      "role": "Production script (reproducible pipeline)"
+    },
+    {
+      "path": "01_project/thermos_ad.blend",
+      "bytes": 22022228,
+      "sha256": "426bbc6c0d5e5b460609615ca8fd8eb224e37af4e7fc8acbe33b63f257fc7986",
+      "category": "01_project",
+      "role": "Blender 5.3.1 source project (editable, fonts packed)"
+    },
+    {
+      "path": "02_assets/fonts/NotoSansSC-VF.ttf",
+      "bytes": 17773244,
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "category": "02_assets",
+      "role": "Font asset / SIL OFL license"
+    },
+    {
+      "path": "02_assets/fonts/NotoSerifSC-SemiBold.otf",
+      "bytes": 11771476,
+      "sha256": "517d9736136b3b4e9aea742a7e1acda1922aea91a4425bd8db79281934055bf5",
+      "category": "02_assets",
+      "role": "Font asset / SIL OFL license"
+    },
+    {
+      "path": "02_assets/fonts/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "category": "02_assets",
+      "role": "Font asset / SIL OFL license"
+    },
+    {
+      "path": "03_cache/README.md",
+      "bytes": 2502,
+      "sha256": "bf6ad6485c10c3463a68250bc3ed1d6d36cf8ed637409ea199e2c2fa00c57091",
+      "category": "03_cache",
+      "role": "Deterministic animation state cache / note"
+    },
+    {
+      "path": "03_cache/animation_state_432f.csv",
+      "bytes": 52918,
+      "sha256": "fd6f40af07affc3087fa1bc5bd4bf11740d854f5bd70423a60581151eeb0e366",
+      "category": "03_cache",
+      "role": "Deterministic animation state cache / note"
+    },
+    {
+      "path": "03_cache/animation_state_summary.json",
+      "bytes": 1747,
+      "sha256": "b97e1313b3e3246ef2d4435a09a6db4b947e437eb94e6aab5683f6be27b66193",
+      "category": "03_cache",
+      "role": "Deterministic animation state cache / note"
+    },
+    {
+      "path": "04_render/shot_01/frame_0001.png",
+      "bytes": 7740138,
+      "sha256": "4c514baced610beab60fd6ac2c8308ffa58b0a864f0095aa6b6e29f82cd06b2e",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0002.png",
+      "bytes": 7740817,
+      "sha256": "f4e56153064ba19d24a46ae05e2c60853da8fa1d8c2cc47e973105402c1e178c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0003.png",
+      "bytes": 7742168,
+      "sha256": "3ea0b3c9e8a4e5cae47450316617fff33eb56628ea4bfc1b3ff0e51199cadf29",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0004.png",
+      "bytes": 7741304,
+      "sha256": "0729c72c29fe2e61bdf51d60e63b496fc045dfd94db4200e9885828fe3ca5fbc",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0005.png",
+      "bytes": 7739045,
+      "sha256": "66d1d1bfaa4ce51ebb4c84d5881dd30f60e793237742d190b0e82e05ff492b4d",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0006.png",
+      "bytes": 7740735,
+      "sha256": "3fc3e669e83c3fcd3b2108613df019b0cb60a81429ced97e51da7f8e08e4944f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0007.png",
+      "bytes": 7739525,
+      "sha256": "e0f9949625387ad0dc0cef76fabb33f80628d2dcdbe7de6c6d1b0e4890a04f54",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0008.png",
+      "bytes": 7738604,
+      "sha256": "c65056e5425ae74fcb8383f38518e5ee3ebd476ec56e87050ac667f1f6580fa9",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0009.png",
+      "bytes": 7739243,
+      "sha256": "415044a16585302b94122f6f43cdfd8f7b0bb7ed129c7e1415f2d28e889e36b4",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0010.png",
+      "bytes": 7739488,
+      "sha256": "7c17c45d96b7a6108cfdda530a714eb3dbc05ea6045c19f132a205c9b6a609ef",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0011.png",
+      "bytes": 7739707,
+      "sha256": "c35abcec79e207691075e445a7afbd00a1e52b3a919b657dc7cc41b513cc35d6",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0012.png",
+      "bytes": 7739913,
+      "sha256": "0cea854ed9b0be284c8706a3ffe258c055b8fbc83a9c5431578834a5c467d91e",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0013.png",
+      "bytes": 7740548,
+      "sha256": "05a9e5e7ac5ea0382e475dcf603988202bb3641c921f21c51d6d938e15014833",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0014.png",
+      "bytes": 7737052,
+      "sha256": "7be5be1c8111cfb31b279e172089076871d8301e65d1fd3e0e28c6abf18dfeea",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0015.png",
+      "bytes": 7736670,
+      "sha256": "b336494396703964a4073561fa55c6dd24d81b755bb0a15360fa3798f5b3d295",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0016.png",
+      "bytes": 7737598,
+      "sha256": "96d10dca04bca041ad7b82cb6529fdcbdfed779f753ce8d3f6b188e5bf6691f0",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0017.png",
+      "bytes": 7738622,
+      "sha256": "e91fa6fd543e65348ae3ff511726de56b44edfcf210a058aea8de3b73f2f5992",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0018.png",
+      "bytes": 7737443,
+      "sha256": "6b6ce81c35341a347e04f479baebcb61d29f6d3b0b329008f69c8c8477c556ed",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0019.png",
+      "bytes": 7737364,
+      "sha256": "64cb654c8c9c372767d0d93d55f3795f8f95cd41e02d92cf2bd0949d11021b01",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0020.png",
+      "bytes": 7735315,
+      "sha256": "796ebcdc92d644eee9986c20f985c79b465207f9814bda7224048815280e61ff",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0021.png",
+      "bytes": 7736063,
+      "sha256": "d20d3a8afbf4cccb69eb9e552540f26f1dfcf1b1862203e39470c361be2990b4",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0022.png",
+      "bytes": 7734889,
+      "sha256": "44fecf6e65446770cbcf53fc67e56d0aa667ff75819602cf8342b08155a857af",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0023.png",
+      "bytes": 7733696,
+      "sha256": "a651fd54cbdf186dc4ee2ddc4bf17e3eae3c97f0fa1821517349600dfa6a09d0",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0024.png",
+      "bytes": 7733966,
+      "sha256": "1ab8b26e03e6a9b711a8bf0f7b7edd25abc494a400dc1f31732b7f4b0eed29fa",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0025.png",
+      "bytes": 7734845,
+      "sha256": "c9da607e80f4895d8b6410d67f5cdafa26631c468ef1347ab513a5355d09370a",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0026.png",
+      "bytes": 7733311,
+      "sha256": "10c834b1b735e845ee065d9b96bba210c5ee40bb7cb82d189fea33fe032a3584",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0027.png",
+      "bytes": 7733805,
+      "sha256": "48afc95581a4d6df98abb7e7c5d7ed9eb5cb13a2d1cacab4991011248f338487",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0028.png",
+      "bytes": 7733717,
+      "sha256": "ec83a0b385311d729053381e5689f505f07fc9443efc4c8bd774b2c24a2e4b9c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0029.png",
+      "bytes": 7732901,
+      "sha256": "948116560618f0cbc6dd160d96b14d0bc014ba8fcfbb934e5e9d1e9cf189208b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0030.png",
+      "bytes": 7730223,
+      "sha256": "4e0091f595a8a89841585ae276a0307cb14b6088bc6635a358ad9a3c3bc0e9e7",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0031.png",
+      "bytes": 7730020,
+      "sha256": "648b2792cca93bb0f8bf0031803da2c2b13a22ca3af680a4849c3f614abdef53",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0032.png",
+      "bytes": 7729258,
+      "sha256": "d7fdc77fe0d63632c1a86d3f6653a54484f1f85f400a1ddc3a9d9e6dc8bb3622",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0033.png",
+      "bytes": 7727291,
+      "sha256": "3b2fdd3dacb63eced6133c243af4c61c8b0ac44f5bc7278127ceeac63b43f0d6",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0034.png",
+      "bytes": 7726700,
+      "sha256": "3a7d3c8c1b5c6a3dd55fda52abd436f6a783a9c6b1d4f812379b9fe2ee71e07c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0035.png",
+      "bytes": 7727091,
+      "sha256": "9a7e03c8208bd1292d7ea503b8685bb48c7bc82930c8135464c2dca4d51c9779",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0036.png",
+      "bytes": 7725037,
+      "sha256": "7cc9a457f1a7e351dd873c57ae88610535d0596430a91aba021e5a563fe167d3",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0037.png",
+      "bytes": 7725983,
+      "sha256": "d331de78af41a609cf4ca649083dcf3d1194dc3e9c0b5b977f5b7d4d9088fcd6",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0038.png",
+      "bytes": 7724997,
+      "sha256": "e8cfac60f4acc1ad19f61c64c93d78a90f137d318396eea089b50fdcce31d594",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0039.png",
+      "bytes": 7723042,
+      "sha256": "e986abdc58c4a6bb7462d7e9f08aaf7178c5f5f61e3a84dc281acbfa19a53895",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0040.png",
+      "bytes": 7723233,
+      "sha256": "ab48a74dd44b60ff96a5e62084fa02915ddc31ad6a460e2d5b4a325a60abe28b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0041.png",
+      "bytes": 7723102,
+      "sha256": "e41090353964b52d24a53255cf676985967da16b61332d644d069704f495eb87",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0042.png",
+      "bytes": 7720342,
+      "sha256": "9a6dea00c7c2c3b2043122c9f8dc2d7814f66fe8d06a85be014ce873c847c461",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0043.png",
+      "bytes": 7717965,
+      "sha256": "ee17e32a252979bd1238b880949f2622ca96eed90afa98f25f1c2c093e9ed2a5",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0044.png",
+      "bytes": 7719141,
+      "sha256": "3184cb383c4da884bc369729d95f32b561a2ddfb6d23924d68777ee5c92a726c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0045.png",
+      "bytes": 7718092,
+      "sha256": "cc31bf2423330fc630137f9112731cd164e57310dd3a083c0fa9c9e296bd1ccf",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0046.png",
+      "bytes": 7716607,
+      "sha256": "b3a6378dc161c5400fc7fc890fa74cc515078790a72f9924be18d67db942e867",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0047.png",
+      "bytes": 7714783,
+      "sha256": "8d9a5b26f1fa6da5a784ab71dbcc2b58132bb29aeb1bf52646a59b1ec1f3ec2c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0048.png",
+      "bytes": 7714215,
+      "sha256": "b1874faff2aa57fbf412ddf37ebf8c391d4947864522b866f5e411c52637f84e",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0049.png",
+      "bytes": 7711225,
+      "sha256": "f76893d7138e779b36f806a89c05ffd0c496b9a8d4de36c6ce08cf6d9797c16f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0050.png",
+      "bytes": 7708076,
+      "sha256": "85949602c3d852434e0fd829bae1afc8f393a7cf8c720a9d7a5c1f83a9cbed83",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0051.png",
+      "bytes": 7705328,
+      "sha256": "c552e1ba321518e0c60b7b2deed276dd7203339285827c0a381a5ccb0ccec091",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0052.png",
+      "bytes": 7705593,
+      "sha256": "46c818a16ad80c8ca16b7643cf981713fcb65dc1b811915e732490111bbcce01",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0053.png",
+      "bytes": 7704105,
+      "sha256": "082937e03ba7467d40209986cbd4971bd629ad222854f078843f97cb9ad46626",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0054.png",
+      "bytes": 7702471,
+      "sha256": "5195c1624aa378db7af12e210854882784dd0debb783194e41b327cdbaa971ce",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0055.png",
+      "bytes": 7699369,
+      "sha256": "a547495487e9dfbddf9938f5f089f27fbec4ce4d9caa2d6e651787ea8fc41cdb",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0056.png",
+      "bytes": 7697136,
+      "sha256": "9fc90cdea14c5f37263f9621092e9c07bd6978b70ccd2e2adaf392921323f3e0",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0057.png",
+      "bytes": 7693500,
+      "sha256": "ad48f425d491f987b07523eb9695f95ce7b271ae6dbedb559123ca4dae747b3c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0058.png",
+      "bytes": 7693304,
+      "sha256": "001ebc6d106da5a1fea4c1d1d7ee3564fc54d5c1396abb16befa92d161104960",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0059.png",
+      "bytes": 7692710,
+      "sha256": "963a466db58a5986a0e44c5cfd5880563049dbd014cf864c0d0f7ae0f0a85ca7",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0060.png",
+      "bytes": 7689697,
+      "sha256": "2c54215f7374c72ce187a83ad4a2ecf5d2e381e10b48e53b9be0dd66f2a7b086",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0061.png",
+      "bytes": 7688656,
+      "sha256": "50f77fec85df301f96559715d5537e7f1de147426b825821b047b01144341c5f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0062.png",
+      "bytes": 7685967,
+      "sha256": "0977dcacfd1d1dcbaebfbca95ce47453febbfbcdf89989f66209ae10d15821d9",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0063.png",
+      "bytes": 7682805,
+      "sha256": "d4a29755a1e5b1f5bcd154eb30f02cc098cb57cf9c16d38d2a51986dc63413da",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0064.png",
+      "bytes": 7681688,
+      "sha256": "95007aec5d894a253f3689fa983e8cfb7cca369c374010dd075a69a48aabb2be",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0065.png",
+      "bytes": 7679382,
+      "sha256": "b418f20a3731bf56a709e839f91c46ba255d072437d9732ac914697ecf8fb038",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0066.png",
+      "bytes": 7674872,
+      "sha256": "e4e6cd7ce99269239b5feb4007bc77e3599b5a6c7a23b8b456e32bb1439c6f77",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0067.png",
+      "bytes": 7673982,
+      "sha256": "0fe033f7fbca7e1ec98c74539324ea99b44db2a47d8f9a535cb8f9c2aca029b4",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0068.png",
+      "bytes": 7672301,
+      "sha256": "28f38221afc30970232e001f901f6da373ba376fdf9007bf39e70960e52c94f2",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0069.png",
+      "bytes": 7669483,
+      "sha256": "53c480edda4b70a51088bfa84ab9d07e965e4ab3800faa0efcc97530f24a62a9",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0070.png",
+      "bytes": 7667017,
+      "sha256": "1bccdcd646c60037f730035d5d18e5d28f9b5a6c167ed0b2987335182bc0fdf2",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0071.png",
+      "bytes": 7663905,
+      "sha256": "fea72ab265116a71b630e2979045b6f7d5366f10d8c6d887a2bc3f254b299a0d",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0072.png",
+      "bytes": 7659728,
+      "sha256": "8039fb0202c97ab53779d0c23188579cab56b831b30ca890c3f24f9462cb5a5f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0073.png",
+      "bytes": 7660291,
+      "sha256": "923e25d1ccbe09f50b1f2bf8dfd49fb99a363c630775d7cf07adc2658ea8400a",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0074.png",
+      "bytes": 7657749,
+      "sha256": "42fb7380db430577b26ce827038a326e9a517aa8af930d22b9aa53f61d9b1aaa",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0075.png",
+      "bytes": 7656336,
+      "sha256": "edb311d4bb3545b347fac237428111af43dc722405ce1613813fc95b1e615543",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0076.png",
+      "bytes": 7653963,
+      "sha256": "0436272559e15dcf6200287f6aac05306856176176afc1c6632bf36011ecfc66",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0077.png",
+      "bytes": 7652250,
+      "sha256": "22d7aa250ae89f1efa67bd7fe7e37936f808591e9c8b1196dcbd33e31e314dd5",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0078.png",
+      "bytes": 7650180,
+      "sha256": "85edcf78613b8a979cb3df7bd0b0f0de2c42ce7b00e04ec29a311309b500cc52",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0079.png",
+      "bytes": 7648182,
+      "sha256": "e43a9dc501cd832d3881a1bf4cefeab1fc7c3a302a9ac40123f06d308562b673",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0080.png",
+      "bytes": 7646256,
+      "sha256": "3bd8fb2a5e238d556a0b908cd7cb66f81733ad3af19025d31a64672aeb5bd0d7",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0081.png",
+      "bytes": 7642975,
+      "sha256": "02cdf66a6d08b17b6b3d236ac0e4066726f01fc183601c493c358f6a25482477",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0082.png",
+      "bytes": 7639464,
+      "sha256": "e3a57542ab02f90587b6085ac86957f27be8d58671f4604f9de27795e578cb7b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0083.png",
+      "bytes": 7637165,
+      "sha256": "cfacdd90d3234defbeb343f03d8d8c996f742fcf948cbc4e9fa087ec32a0f9bb",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0084.png",
+      "bytes": 7636302,
+      "sha256": "9a115350781d07f392f2c98847cdf6b075fd92d318c898ae95d0b402a4755f43",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0085.png",
+      "bytes": 7635002,
+      "sha256": "6b325bfe676c58b6f8d5a462c04988a2d47c347ef2b081b5aeaa109b400096a5",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0086.png",
+      "bytes": 7632215,
+      "sha256": "63b116b48305ab3884e70e79b922f4e40c983ed2ed4628a31106a331a47f49a2",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0087.png",
+      "bytes": 7630480,
+      "sha256": "f6709debae3f3697e141d420ffda2302c055f204cd5d348ad784e989c4a503a1",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0088.png",
+      "bytes": 7628841,
+      "sha256": "ed20db87f5a7a979bc20f7f35ea37a52510193960ea5418414bae321940b1239",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0089.png",
+      "bytes": 7627820,
+      "sha256": "29bdbd71a1107c96df184675f6088610358dac1719425c17b649b4eb32d9e08b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0090.png",
+      "bytes": 7626800,
+      "sha256": "ac630f3a7926635aa0082792b3fc2f3ebd0454882063cc7f64ff3b6d47f1ec26",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0091.png",
+      "bytes": 7627884,
+      "sha256": "ecb0cf46219003d0cfcd4237c4dfaa2ed4a38dcd83bf126edaf90bc60dfcc41b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0092.png",
+      "bytes": 7625356,
+      "sha256": "ee50b91a5884e8e42135ffee4562127fc9779cf03879b8629cb2a60ea837ed1a",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0093.png",
+      "bytes": 7624871,
+      "sha256": "391bea4617e711af36bf8f973ef818ed2411ab39153c5c7d5b965a5c9ba621bf",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0094.png",
+      "bytes": 7625352,
+      "sha256": "c8f2db920f85f1d5a3852298c806f30285a592b3476e64049f593e895b8d48bc",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0095.png",
+      "bytes": 7623227,
+      "sha256": "17c92de6a74881bce0f86db879d3031965156e8a31227ed973c4295946428767",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0096.png",
+      "bytes": 7621751,
+      "sha256": "56484981582c6ac92426ffd11690b2bcdebfd8bff6bb0d1613a642339ebd99a0",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0097.png",
+      "bytes": 7620804,
+      "sha256": "68c18f38469622bf495656c37ebb3df29ee58a8eaa5c2655f33953f48d76f3bb",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0098.png",
+      "bytes": 7621663,
+      "sha256": "6e8bf7267fe4199a2922e8f109c5c6e2454bc1a9b007187854df617c565d5278",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0099.png",
+      "bytes": 7620412,
+      "sha256": "3af56d766a588aed509505764a96d5c8bf306c0cec4da62772dea32ae5fb2901",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0100.png",
+      "bytes": 7619469,
+      "sha256": "3dda8df681bd44396799486736759518b0efa85f23ad8457af7389dc75157fe1",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0101.png",
+      "bytes": 7617121,
+      "sha256": "129e0abc2991c66c2efd73f31a6fb70340b27e56a5e42061be8e96cb0d769cdb",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0102.png",
+      "bytes": 7617943,
+      "sha256": "791048e6f68be36ad6657c3c4596969fa9d6e7ad7c3f024717a31828b3f5e67f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0103.png",
+      "bytes": 7618903,
+      "sha256": "82686ce95dc0b6a41ac0149b5204b54cc056dc527e517196ad1395578cc34658",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0104.png",
+      "bytes": 7617266,
+      "sha256": "94662632834fbb9e710a9ea85192d49fd83fc2dda508bdf38ba061484f4dd8bf",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0105.png",
+      "bytes": 7617642,
+      "sha256": "c838bfa51b97071eefe24b4af628468cb0a347e21487c31792c0ea17c130d4d1",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0106.png",
+      "bytes": 7615950,
+      "sha256": "0060e78b330fae3ae4ff5a512bb0393375133b62e7fa5133dba37b980c0bd1cc",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0107.png",
+      "bytes": 7615829,
+      "sha256": "7f519f0dee1845dd6cd599a43a6b0726bc2e21dab8fb686188832463453577a8",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0108.png",
+      "bytes": 7615616,
+      "sha256": "11e787219fd6470a81eccfb46791790c9b6d0474e408e2ee3e3c80479727ae2a",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0109.png",
+      "bytes": 7613736,
+      "sha256": "c28067507c2c92a2294c7337a4410e9f5496903db17c12e66e20f8b7bf11979d",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0110.png",
+      "bytes": 7615047,
+      "sha256": "115565f607b728296adb54ef48dda316f01cd11248189ee5feaf7c945da538ea",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0111.png",
+      "bytes": 7614699,
+      "sha256": "5b0a6898a5266af87e5582c7c00fca0cc438de1878803658603f581d48c614b0",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0112.png",
+      "bytes": 7615650,
+      "sha256": "d01c4d8db07ce7558eedbcfc18897a6518c799b0a10cc26a13446e9912ee45be",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0113.png",
+      "bytes": 7614447,
+      "sha256": "cfcb8506cb4a20efdc1231679c3db83df809114dd11523113c4f7201500efc10",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0114.png",
+      "bytes": 7615034,
+      "sha256": "83013915472141fb63f9e1f3dfd3896ed3457f6f0ef1fba56342500ba53fbc54",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0115.png",
+      "bytes": 7616134,
+      "sha256": "d9e1341d4f5e1db61385903ed180aa925ff503d9d0df2fc78cc5f0472532c44c",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0116.png",
+      "bytes": 7614571,
+      "sha256": "e31d3bff49835f6a952ad6eb5cea775d4705ea38907086c6c31c726cc32a517b",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0117.png",
+      "bytes": 7614321,
+      "sha256": "848a0a2510ccb6059eef3eaf4e265baf4ddf2ce11f0066368263361fc1a8ec9f",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0118.png",
+      "bytes": 7613565,
+      "sha256": "ca160b82032402842e01877bebef2d29612a8a74c30803297c1707156c7c2057",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0119.png",
+      "bytes": 7612388,
+      "sha256": "f0325958460068ef59e2be4f20d3358fb175fe0218acd17ddb6299e4e33b1a09",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_01/frame_0120.png",
+      "bytes": 7612944,
+      "sha256": "def96502e2bb0cbbf9b2bfb5a548096ab2f2ce935ea78664d12146c397555dd7",
+      "category": "04_render/shot_01",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0121.png",
+      "bytes": 7634477,
+      "sha256": "422783b81e34ec8be683f56c0803e4757d03a0368582bfe9570f78e4a276d3cd",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0122.png",
+      "bytes": 7635150,
+      "sha256": "eb0c841f21ef26e0b6d26426bdb109e47d104df5cb9110f692bf32fb23c04118",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0123.png",
+      "bytes": 7635905,
+      "sha256": "3a39a410c0e38b160a0c72d87be5fb388950f5eee7a600553399a08e998ef233",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0124.png",
+      "bytes": 7638792,
+      "sha256": "fe26924998fc5ed1d6db1da127d2d31270ef0fdf99b8e5bd7425025b5844e279",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0125.png",
+      "bytes": 7644498,
+      "sha256": "8a4d726588f5506bcfdc968b67b4cbade8d2bee5e98c3576d3c3bf79370de643",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0126.png",
+      "bytes": 7650422,
+      "sha256": "9d31f13122a1538e52bc26f45c0456fdb5ca7fee7d836262a8fabba4a6e16672",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0127.png",
+      "bytes": 7660208,
+      "sha256": "affd6f3055b67edfe789209ad948b9b2e5d66d32ef10098325d02d21ce51f6bc",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0128.png",
+      "bytes": 7667484,
+      "sha256": "57ed464625873edb3e9fddc318f5247993408a59e959ca961fb1b729d95f2aa3",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0129.png",
+      "bytes": 7675691,
+      "sha256": "50c5577279de6336f9639acad70c09d179676af76a9b32f77242278a18c2cbdf",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0130.png",
+      "bytes": 7688046,
+      "sha256": "bb29bf9c7617f46f6c73974b932cc67c005b1b3f79eb6f759e46b8d5ac2e739c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0131.png",
+      "bytes": 7701761,
+      "sha256": "99c62d729dddc74e2b504095aa86c090a6863ab3efeabfc316c749f93e36444b",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0132.png",
+      "bytes": 7720754,
+      "sha256": "a99afce04c8f7ce0e9aedc608922653fbd7d357b14b8b5e1d1cc3b624c9ff4d4",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0133.png",
+      "bytes": 7735495,
+      "sha256": "6a6a01678683b21c083eb6d4effb76b117aa4a16c5ebf426db9a2f1908708da1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0134.png",
+      "bytes": 7746619,
+      "sha256": "3b31cf2294c94516c695f6d46ccd9d12115c1f1da7e6776c27f02b5e8a284cc8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0135.png",
+      "bytes": 7759631,
+      "sha256": "ba0bb8e0b137de5b31ce1cf86b532fcebd415efedbca47b33baef91a98df455c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0136.png",
+      "bytes": 7767620,
+      "sha256": "97c7b2784dab4c6b6ca3b1a2f28637f47b23422ffa45850f23adf09f47506a87",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0137.png",
+      "bytes": 7778283,
+      "sha256": "75848f8f36341799b63b250240e437d30907cea2d310613c70dabc7612386ff0",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0138.png",
+      "bytes": 7790214,
+      "sha256": "e788fdea49ebd993558dee000cb23e185af054832ca19e44db06212f525177eb",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0139.png",
+      "bytes": 7795703,
+      "sha256": "343cb11a62428893aa7f5d55565bd54a506943b2fa00fe01d402265a216a910d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0140.png",
+      "bytes": 7798974,
+      "sha256": "345228667e51500f56ba0bced3060ddb6f9ebb91a0ff520793e56efe8ffd1877",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0141.png",
+      "bytes": 7800570,
+      "sha256": "d4b5ed25dff95a6df6fa9023a9c50198da83d7fffad920fa33ce904acb03fb9c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0142.png",
+      "bytes": 7803023,
+      "sha256": "7b1183073b63836555c9b7924dc0353f8cf0fa9daf49a0902d1760b7d2f900ba",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0143.png",
+      "bytes": 7805865,
+      "sha256": "57fe2fa25c3baabee863e3230d7e12f3a62e6836fbd002eb92069073bbf9c4bd",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0144.png",
+      "bytes": 7807859,
+      "sha256": "b7a176f3f035a2096bad6baa98d1d9a501d454f7bc058b8a4009cdfdfabbafa1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0145.png",
+      "bytes": 7810273,
+      "sha256": "efdcc2665a5a9964feeb19aaad6e1525d1fd2d52a31a27f5639c3fb001ba5b53",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0146.png",
+      "bytes": 7813614,
+      "sha256": "eefef568ca33d9b6a03c7d747645079f881a06b704d9112408f1095f3ca3c831",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0147.png",
+      "bytes": 7815143,
+      "sha256": "3e879066aa71379e585ed22ac990cf311993cbadc33cfdc3b4889be1aeadaed1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0148.png",
+      "bytes": 7817877,
+      "sha256": "66263d94551d2009f016cb050428cb9832fa1a0c6dd000c22d2ebffbaf525ed1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0149.png",
+      "bytes": 7818514,
+      "sha256": "e52194054f682c003bc52be1a6adc33eafd669d12b0fcb09800d8ef1f31c9a2a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0150.png",
+      "bytes": 7818441,
+      "sha256": "8086c9fa5969b626f63e768beb9bd9b82697d74638611767cca7d58cd04d8d58",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0151.png",
+      "bytes": 7821724,
+      "sha256": "23122b746eb9514506fbcf241a45095fa7b79e4341f6cc2394d4e4c0e03f21d7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0152.png",
+      "bytes": 7828099,
+      "sha256": "ab7ac7fcb2de738fbf41c5610019005e07afdb5e48731ed872017ceea802f8f0",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0153.png",
+      "bytes": 7831997,
+      "sha256": "d426d25a5c3f5d7fbd35cba929d5126fc35fb1d9d409e20dae14f69bc472f363",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0154.png",
+      "bytes": 7835007,
+      "sha256": "0887d2ec047408f86db407f20b935ad71d398f78b77fef09cae9ea65bf368a76",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0155.png",
+      "bytes": 7837816,
+      "sha256": "5b401a8336396d7b3796e10cad8ae2bc1c8da445852b5cdfc97b4f85115e1347",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0156.png",
+      "bytes": 7841832,
+      "sha256": "95bc0af6a88113446a320b6f3b7eb357ec9819f6990625e7f963fee547c0db1a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0157.png",
+      "bytes": 7852740,
+      "sha256": "301b94272585f10f6ff593e1e75dca3b30ae5bcd8a9c3c4c466bacbf877eeca7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0158.png",
+      "bytes": 7871428,
+      "sha256": "9736e55ea56094f1b7810c622a9fae8729aa46d6c5cc8cd0c26be1ec2f28afe7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0159.png",
+      "bytes": 7882506,
+      "sha256": "2acc598bbd4ad5aed4817900dddde97e020e7947b440ae753d1c5faf2449356c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0160.png",
+      "bytes": 7892590,
+      "sha256": "bd581e858e9ef9e9e7c0b5c27507732cd91c250a86a8b4e7ba0089dfda29b375",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0161.png",
+      "bytes": 7901807,
+      "sha256": "bf6e4af10a12490e3e1160219da89fba7895f124032a5d26105123500d7bee87",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0162.png",
+      "bytes": 7906940,
+      "sha256": "ba85353028f34b3935da3f27e4d5ab0e88c0c7318656467659f3a8cf3d54ecb8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0163.png",
+      "bytes": 7911543,
+      "sha256": "d1d64bc8a5d2d4d1c771df10d6041f6e0d9ce9e2d18ef590ad3e02d434fba8c2",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0164.png",
+      "bytes": 7912519,
+      "sha256": "65ccbf4bbaa9a141ff5ac7c3f0f684a73febb857a8ee2f4ae5ede69398ea480a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0165.png",
+      "bytes": 7921465,
+      "sha256": "8f3ae77bea6eeeedc0b768f73de924f35ec442e26c1b9200dd9da25226c9db1e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0166.png",
+      "bytes": 7924277,
+      "sha256": "fdedbc6057f5a3eebc0f0cef3fb15f8dfe5d94b01f964598b5613507c19f158a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0167.png",
+      "bytes": 7931566,
+      "sha256": "1a0c1854241b25ac9ae6b4e0bcb87994d2434c29212d4f975bdb44fcbf26ddf6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0168.png",
+      "bytes": 7937063,
+      "sha256": "dae134a8c94ff6deeefa103bcdb750804abc52db23bfdb32e87c1a22c11f7990",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0169.png",
+      "bytes": 7938095,
+      "sha256": "4377710b16764ee36111f1a09fed41c0e98047969462c653a24b2f6f13ae6913",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0170.png",
+      "bytes": 7944009,
+      "sha256": "89bf815425b742561eb40f43b7e2785a2b205e411240a65d85d09d15aa254fc3",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0171.png",
+      "bytes": 7950024,
+      "sha256": "2def99d7da4e4547aa553677af3d8e6e43e3b5b3f0b65a2c21263849a3bf6177",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0172.png",
+      "bytes": 7952736,
+      "sha256": "282fa72751b28586e5c35bf7bf65aa5394e6879d406d88903124553ee9110612",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0173.png",
+      "bytes": 7957902,
+      "sha256": "9e8a7568c2b494dfb13e903b24c4d6ac7813030421e4d41ab087e941909141a6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0174.png",
+      "bytes": 7960779,
+      "sha256": "97eb7d59991191d84bac1dcad65b751f0dcc127a80501ea969f2a137a893c293",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0175.png",
+      "bytes": 7967018,
+      "sha256": "248a0fc9e81c1a0d216c9b5a846aba144f666d08a1dd2e9e176319bcb891b2fe",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0176.png",
+      "bytes": 7967077,
+      "sha256": "77e6900d6535a7f8c44e14fa63d7da9d5d20b26d02a20a0867ba94de8b32d615",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0177.png",
+      "bytes": 7968853,
+      "sha256": "da314104aebb71d6972e6d00419a3ebab6dc98b12f6c351caf5c50b88713188d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0178.png",
+      "bytes": 7974733,
+      "sha256": "7de9d31374d30b5dbf279558896ffcac47a734f4148d7bb0df633af2ffeb9521",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0179.png",
+      "bytes": 7976766,
+      "sha256": "cb1b47c855365b9f10b7cbd9508aa853b4107b0caad79a894b02a2bcef920161",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0180.png",
+      "bytes": 7977762,
+      "sha256": "f1b3ffd6e579bc44418cb96dd1d2ff5f099458fca2f098afcf4776ab87b1ca8c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0181.png",
+      "bytes": 7977732,
+      "sha256": "9ee98e75182e26a03e19c17a93a4e803f0eaba9c3be02c2596f11251b76fc464",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0182.png",
+      "bytes": 7983159,
+      "sha256": "ae818230dd372c5ea0d91d423d61a4b537044636ab406ba1328b45e61b2adc37",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0183.png",
+      "bytes": 7981664,
+      "sha256": "669faa2603106734e42d7ed61e0c079c16f96a37b3f21458abedbde5b063c855",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0184.png",
+      "bytes": 7983187,
+      "sha256": "59d56cfa8f82d97e989508d829b40ac3e82eae4f0c5c5a986ab0737ee4e9b043",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0185.png",
+      "bytes": 7986121,
+      "sha256": "af8f077b43105270768b269b0ca578ca41ae1a735a1664a45ce0f7b227c2f68c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0186.png",
+      "bytes": 7987745,
+      "sha256": "00ef881d4a67655ee1cdddd74a57ad994a93853827ec416bc9d9ae9710e7c52d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0187.png",
+      "bytes": 7992547,
+      "sha256": "3f7dee3899d5b21bd98a7aa7d30a06a39ec679c3f6eecb0301e419e68985f6a6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0188.png",
+      "bytes": 7993792,
+      "sha256": "35c93aa41690b4cf1ba08685106fa5ece28e92ac33b4e9925885d5211f61c7b7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0189.png",
+      "bytes": 7996455,
+      "sha256": "b46552a2bd130d9b51125f7b12cf4e42245ac11a7dfaf0ab52979bb4db81b13a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0190.png",
+      "bytes": 7998954,
+      "sha256": "0c755902d97ccc844f049e5fa22174fbaf2a859d84f6041d3892d15adf0fc9a6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0191.png",
+      "bytes": 7998189,
+      "sha256": "aa999024c0b9d938b01e173ad91196a33c72bb299f17ace1dc14e4762f21a1fc",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0192.png",
+      "bytes": 8002726,
+      "sha256": "2f5b220db9bc7606517678c84bb9d2952981407396dc86f7cd383be10c1a94d0",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0193.png",
+      "bytes": 8003619,
+      "sha256": "72464b57d6e8ec922087a7a88055952411bba40f57d1143213ff83139dec7082",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0194.png",
+      "bytes": 8008922,
+      "sha256": "b23a6267cdc68cc704e52be14f296925597de37356249d6b9570fa559356e469",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0195.png",
+      "bytes": 8007671,
+      "sha256": "374079031c89dd43dd89b205409894c6ba848ebfcbc82b7a7ca23eea44053709",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0196.png",
+      "bytes": 8007793,
+      "sha256": "d59d18436cd82033b0c6259f49cd2908cf0a93831bdcd2f6eb6d2bdae3efdf35",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0197.png",
+      "bytes": 8009256,
+      "sha256": "5817349d7c20d4733a5cf8238a523bbafc30c7ff9dbdbf5484d6d0cb2bff2bcb",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0198.png",
+      "bytes": 8011966,
+      "sha256": "c7729967f676c625bf8163e0f6aa94db5a7f58e11fcdf2795a950fa081b446bd",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0199.png",
+      "bytes": 8012799,
+      "sha256": "75a81542913e004140fd2a1fd6be5535d5764232915be3d8f40c2c4376afdb72",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0200.png",
+      "bytes": 8014699,
+      "sha256": "9029faed011540514bda9768f553cfa7c1bd1dfb9e86e39b660c14dd27e544cc",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0201.png",
+      "bytes": 8013680,
+      "sha256": "5407d5c76f299b6221ec9a465131db5897b8311b6c0c5976e601fa9cb1dff17c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0202.png",
+      "bytes": 8014744,
+      "sha256": "55cb97adf70305f6b49f398afa58b4dfc4ef5803a97da1ede149e4847ac6a985",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0203.png",
+      "bytes": 8016003,
+      "sha256": "766a4780c150623500f2142022402ef9a9f8ef7a249aacf5384b0969d398f2f5",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0204.png",
+      "bytes": 8019486,
+      "sha256": "aacb0b0bec0d58ab05b93145c9705b1e1f12d457e6e16942e28593108e0ad694",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0205.png",
+      "bytes": 8018184,
+      "sha256": "636503f81cf65e7055b353ed424f5254eda4dae5467b9352a1d61b6a7fe4be6a",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0206.png",
+      "bytes": 8018747,
+      "sha256": "595e4397aa5163893733dbf146742a44f8be92dcd47cb10f158d9ee22bcf30b4",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0207.png",
+      "bytes": 8020051,
+      "sha256": "d46de154fc39a3cf3c4e9b36b0a040820967b5a63d3994a483345444697540a8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0208.png",
+      "bytes": 8020902,
+      "sha256": "3a0878ac6fd860be2ae73e2a8df5e7f09569a29daf0135f6e45aece00d9fd72f",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0209.png",
+      "bytes": 8019624,
+      "sha256": "856d7dd94f0943d4d74ee9264a34ea45df1f2a23429d5edc3103fb7c05e847ec",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0210.png",
+      "bytes": 8020828,
+      "sha256": "89fbb6de7c5ce083330521239f8a8cbd11afdbd38d61895d548011d268e46244",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0211.png",
+      "bytes": 8024439,
+      "sha256": "329fc24114012ff00a08be214ff6a2aa249fdc261991bf207d8ee25445fa4ce5",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0212.png",
+      "bytes": 8025717,
+      "sha256": "5dedd759418725322b147ef431114efc16f72c919ca7d92f042b2ea928bf67ea",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0213.png",
+      "bytes": 8026706,
+      "sha256": "e7ecff7c240d8fc01367bff987048c7e759289a8a2da565bfd4a67ffcafd8eea",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0214.png",
+      "bytes": 8028640,
+      "sha256": "647c6c6e85a81dfe4186a4dbc996fe88c6c687b4a73b810f865ee3715312db9d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0215.png",
+      "bytes": 8027176,
+      "sha256": "d6821c824f6c9f1fc922f652c6cf00d022abebd5b7a0ffa7b7ca3e0969afb567",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0216.png",
+      "bytes": 8029063,
+      "sha256": "e74200ba8751e0637c36da8b13a3fca0c598c43400a952497b7eca0f7eb28e99",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0217.png",
+      "bytes": 8028028,
+      "sha256": "0b505ed241417bbc7b607e8596317bf8d05fc7440874653b0ead7e74e11a4682",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0218.png",
+      "bytes": 8030071,
+      "sha256": "2ab2f722a8cf9e73ce8e98432539a503be3b302b2cef241908b77cf8cd5ecfeb",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0219.png",
+      "bytes": 8030134,
+      "sha256": "79ec6e5b5fbef2a6f2a8a04c7739a46e181be3ddca41357cf3e9cfbd8b8256cd",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0220.png",
+      "bytes": 8030658,
+      "sha256": "8be6d616f2ce3a0b5d258f05a46193dccfa1aa178232d2c9aa865127f36c7477",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0221.png",
+      "bytes": 8034054,
+      "sha256": "b4a7659c3538b1a266e4ac4c41d2ad5c5211f8918332f7b5af438b880d14d978",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0222.png",
+      "bytes": 8031847,
+      "sha256": "d2377dfbc1aa9508686cb4545284023779ecbf66e39968225cfad9196b5daf93",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0223.png",
+      "bytes": 8036293,
+      "sha256": "dd8e022cf4b3c6db3980cbf01861165e3a1fc107478edf0d758974f25faa2ffb",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0224.png",
+      "bytes": 8034572,
+      "sha256": "0cf8d498990f05125dcee3e307d29c3f8aea8e8254be74d8d19faef6d50e7609",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0225.png",
+      "bytes": 8035449,
+      "sha256": "8780a2c885aff615a202e5b78771562d8b43f14efb38c2962bc1bcf32e877004",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0226.png",
+      "bytes": 8038344,
+      "sha256": "4220484cbf4ee7e6009d85e7d957f4fb093b4c838f61c5802f941b0eddfe5dc7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0227.png",
+      "bytes": 8039015,
+      "sha256": "fb9ac5ef490c56fcdbed7574c728bb9a4ae8b476fb2bf1eb24b20eccb453ecdd",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0228.png",
+      "bytes": 8039075,
+      "sha256": "9ca901949dd296774757edf977ced4136b675a70ccb4c1ae3c4de2ee0fce7094",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0229.png",
+      "bytes": 8042046,
+      "sha256": "010c932a7f9bfc5d193fd9aa55f875a4c2b2d4784b781d56df6749b5ce6bfc5f",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0230.png",
+      "bytes": 8043859,
+      "sha256": "d541850d24c57002b521fca810b99f979e85d933da1c157b2d6604841a38ad82",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0231.png",
+      "bytes": 8048214,
+      "sha256": "f57795af466615b07b124ddaf4e49bc2ce04e773deace565c2329d61ad0202c6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0232.png",
+      "bytes": 8049342,
+      "sha256": "c235e9c67903648de29611c8b2ed82bb74c27e217b97b324c8d8cc10362ed26c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0233.png",
+      "bytes": 8056440,
+      "sha256": "243b98a154061e044dc716d141b285f9b0911615de9b7820ad87f4fcfc6b8d44",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0234.png",
+      "bytes": 8064562,
+      "sha256": "160fb16173f4f2fb820d4b27d73ca8e336eadc0f00df9f27848a4b47a65d00af",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0235.png",
+      "bytes": 8067437,
+      "sha256": "2fcd4888854397837a507f8932ce35803d694a0c01c9dd1d18d82e67b90c599c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0236.png",
+      "bytes": 8074202,
+      "sha256": "5590d2fd63149d27c14fcb7eb9b164ec23fc0d447bda6b66b85790d18d109879",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0237.png",
+      "bytes": 8078094,
+      "sha256": "c3a5a65f02bb2c824c8ed720807a458e647485c619c1829408237d6ad9d7fd56",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0238.png",
+      "bytes": 8074795,
+      "sha256": "0d35b1ff56010a16ce5addaf17bede0bce2c826239c1084d3fcae99776ca5fdf",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0239.png",
+      "bytes": 8070499,
+      "sha256": "2f21085b3428098218e8522756f34b7e28e9a46bfc1caeb69ad89f652d3c4238",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0240.png",
+      "bytes": 8070083,
+      "sha256": "8ea095f91afdacab9b1611a3132570e6328e70b041bbde8d3e1619cc455b8c3b",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0241.png",
+      "bytes": 8060253,
+      "sha256": "4589531e5349547c87e2a7428e4448768778005fb820c7995b9a4b39d9ba2df8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0242.png",
+      "bytes": 8058808,
+      "sha256": "11c1ebce06ccb563d9ecf2e203d0e6906f96962d26d82f261e69caa1bce3f3f3",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0243.png",
+      "bytes": 8053772,
+      "sha256": "e45e66660f351423a539239cc6fa064cea94ec8eaac17e0a82377a6f8b9f9d0e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0244.png",
+      "bytes": 8052294,
+      "sha256": "7b62a02962ddb61f5fb14516ee381c37dc59b27d8a7688c55a731d3c94ed34fa",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0245.png",
+      "bytes": 8053573,
+      "sha256": "ec59c9dd8430c6cdbbe283119235878d9da34c4751377b7e79d89545f9031274",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0246.png",
+      "bytes": 8055593,
+      "sha256": "bffbd371f95f97c911bce287f1305094a1ff39b71f48f77177c466401185c0f1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0247.png",
+      "bytes": 8055558,
+      "sha256": "16e1d49f71d13b9febe331901fb88fc537c6f2fde326d45dadfd8444b4d47cff",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0248.png",
+      "bytes": 8054620,
+      "sha256": "c427a7568df06c73fb65c453779e3167e108e9983e31eb69d5461cc95d0551c1",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0249.png",
+      "bytes": 8053745,
+      "sha256": "c39b054fd63e5a4c8f4c9619d3f7f347ca1c0b94ff113a94f6bbc584d4a0cf11",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0250.png",
+      "bytes": 8057053,
+      "sha256": "7a825fbdc29eafc641c09fe9fdb74f48fc242ddce844a786ef6e8390a5368b01",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0251.png",
+      "bytes": 8058160,
+      "sha256": "0c181256864bf0ca9f656b3a321ad56231ff7f94317d159a166b6ea252680c40",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0252.png",
+      "bytes": 8059818,
+      "sha256": "f745cf492428cf62fd610918fc29c87dbb455d43fae57c14ba716bbc231ae35e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0253.png",
+      "bytes": 8060688,
+      "sha256": "9a83e5cbe47f09f4f9848c1fda10a55e24da5c2eaf8427fecc09cfb7665f4e8e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0254.png",
+      "bytes": 8060835,
+      "sha256": "8d1a76bc47f560b43ccd47a49c01a08a2331125c40bf789d27971ca04f26a1d2",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0255.png",
+      "bytes": 8063042,
+      "sha256": "294ce884d3f45a071d04a8af7e13bb0f24b3b2a81de71994a4c4469d9d20ddaf",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0256.png",
+      "bytes": 8062492,
+      "sha256": "347ac4cd64c5ab852c8303e9a357ad51b6bb04c75aebf07dc75f4a8e059bf80e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0257.png",
+      "bytes": 8063073,
+      "sha256": "acddc8dec00f0cb532148f403177bccf3f2deaeade461d2c9d8525eeda49b393",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0258.png",
+      "bytes": 8062575,
+      "sha256": "11395886d0ab6a921ade52ac8143db0435536304a210e71c0f861129f9584657",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0259.png",
+      "bytes": 8061422,
+      "sha256": "9e473fffe5308a6898bddda3c942acdaad860f2e127d772a0b4d4c495a24568e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0260.png",
+      "bytes": 8062330,
+      "sha256": "4982792fe352696f04b3f715ec0d32ad7739018d063ad8f39ae2d90f29e8ef2d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0261.png",
+      "bytes": 8060780,
+      "sha256": "ceffcb48c90aa745672dbbde2b003d3873f4a8ec66e4800dd5e89678b56e3b7f",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0262.png",
+      "bytes": 8061135,
+      "sha256": "ba36978c614b51706d99146b79f4483ead27679020a86c485770e68bc336d843",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0263.png",
+      "bytes": 8062192,
+      "sha256": "21be505d3312bc27d9164c31ba9aa9349b39e4174f1d49a5138f264ebf6194d8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0264.png",
+      "bytes": 8063247,
+      "sha256": "02fec97c6f695191fe8bdf48d2dc8a0d79409e9942fef2104b7c14977d0d4a0d",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0265.png",
+      "bytes": 8065946,
+      "sha256": "f063d33134d63b8da801a0448b4d8dc5af95343401be08f9d206a232e79002d7",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0266.png",
+      "bytes": 8065601,
+      "sha256": "92b980cd13581c5fe43401a84350ed3675300c647c9c862d0d2bc1acb394f56e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0267.png",
+      "bytes": 8065414,
+      "sha256": "5509bacc68c97d1a3b02d2dfbd8a3b1180c8d36a941cd6438993e1ae790bb142",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0268.png",
+      "bytes": 8066583,
+      "sha256": "c23ac7daa07839d72f543cb3289004e615adc51c97ddbf8cc75da28335eb9b9f",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0269.png",
+      "bytes": 8066304,
+      "sha256": "f1d9adf1ae7fbc8eedbc3776bc0796ba882b2b0a9ee6bc94b80522dcce23886c",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0270.png",
+      "bytes": 8065429,
+      "sha256": "21b092d7bcc8a65147f96cf1066ebcd9343cf98a2045fa4b0f2be53cbcb5573e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0271.png",
+      "bytes": 8066741,
+      "sha256": "210dd43d6ee622fd738887a84141f07f396f57866448073740281414688b8272",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0272.png",
+      "bytes": 8065576,
+      "sha256": "1b985f3108602759331141089d496d2d6d057c3de76915faeb64cfe8c33dde21",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0273.png",
+      "bytes": 8066199,
+      "sha256": "e7954c1a5b97395afaa1b45e10ad0305b2f065023a5980bb3600728da4f5e7a8",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0274.png",
+      "bytes": 8065467,
+      "sha256": "67e934013b84b1010811cac11e81337492ff8b4eb3396ca775c8bf3dc968f03e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0275.png",
+      "bytes": 8066834,
+      "sha256": "281c34b665be7bc2ebdfa2aa694e6b3a5b51b222b06368d7f46da2f82e610189",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0276.png",
+      "bytes": 8067670,
+      "sha256": "f105406045919882261bbfcb307e2fc74f88d349b77e320788b8ad3bea1a4802",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0277.png",
+      "bytes": 8067609,
+      "sha256": "c816c0cab033901e087fd5125510877ee9b6861338487daada199b30900f7a04",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0278.png",
+      "bytes": 8064240,
+      "sha256": "c15632a244a4fe37915971877e5649f8454fac5e7036b89166048eef37c14856",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0279.png",
+      "bytes": 8065313,
+      "sha256": "dc8ac42a914b326d3a49f555b9bd393a70a137834dde73613c743d101b05a0d5",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0280.png",
+      "bytes": 8065718,
+      "sha256": "26f75242c36396d73daf117da09b7439061ad7d4f5a0cd005539f3e5342602d4",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0281.png",
+      "bytes": 8064839,
+      "sha256": "a9edfe702dc86c8f464c93c15dfb2a688a644e76d8c751b731ac94b0add44a9e",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0282.png",
+      "bytes": 8065706,
+      "sha256": "3eb1cac26ef5458e8abdd9b093ebc37d3907a480b0c3b07e497522171587bcd6",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0283.png",
+      "bytes": 8064871,
+      "sha256": "4f3e19099655e0f55c8deca59fa6f5654699ec2da02bfe6962588e682c91df38",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0284.png",
+      "bytes": 8063760,
+      "sha256": "d01294e6eba9fedce4e9d542d6f7bfb832e986e4e363b7cf80e6ca352c7dcc16",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0285.png",
+      "bytes": 8065168,
+      "sha256": "fe3ebd445ae7d22942de89908716333bff7a20490951346613134bc24e389bff",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0286.png",
+      "bytes": 8067154,
+      "sha256": "03f5e1ca98ebf7cc37ae08fa3137f002be00206595b4cbf066f47334f4c62190",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0287.png",
+      "bytes": 8066158,
+      "sha256": "23c14a30801bdcd21291c19da717dd47f6ea79ed87b0762b0352bedee1390738",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_02/frame_0288.png",
+      "bytes": 8064766,
+      "sha256": "ebb256111f7203ed85fe37d98521c55241db9d1c658b416378be3a368323d830",
+      "category": "04_render/shot_02",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0289.png",
+      "bytes": 7980803,
+      "sha256": "0c6e495a7e9bd6c7fabd114f3401ef90ff2ab9e53685c21035038804b6d22c9c",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0290.png",
+      "bytes": 7975422,
+      "sha256": "dd6ab98a80f3c5f4a9e8b13d396096be9328d060826a6de93ee723da4ccf4449",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0291.png",
+      "bytes": 7973767,
+      "sha256": "f844cbffa3be1d0f30ef51406c460969871ef8fbf45a59f088d9004352d69c74",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0292.png",
+      "bytes": 7967986,
+      "sha256": "254e4c9d4734b8a8da7909c8d9e116c201274d5caa4ea0ceb95a14a1a038ce30",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0293.png",
+      "bytes": 7943899,
+      "sha256": "3dd362b13edfde6d26e9fd9f51c8fd752e5589a0f1d818bc51f95d3b7991fca4",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0294.png",
+      "bytes": 7934180,
+      "sha256": "5e04bd5eb8161bcada90f67c67282a19e7715bd6fed83bc292603f6c4eaa9c8d",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0295.png",
+      "bytes": 7917880,
+      "sha256": "091a84f9997c5460ea2b7ad674fff91c5ba4cb3f7c6c4ee8ee49d5539b15e460",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0296.png",
+      "bytes": 7894282,
+      "sha256": "e6a456c71748ed463049b55e441d19e32a1335f1063b58e0ffddc1d8716bea6b",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0297.png",
+      "bytes": 7913939,
+      "sha256": "73cea244fa471a578f44435b59ecafbc0eb3fa23740c6aa63e895734fad40aaf",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0298.png",
+      "bytes": 7931873,
+      "sha256": "85460550bdf40fb840898aad2cea86c7002c1d332270b01ff6ace17f640a8f3a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0299.png",
+      "bytes": 7976261,
+      "sha256": "66c01132e95d1a79afc58e1c30b7010d2e7a232ebc2cd6447a5ad9ca1b0b0bce",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0300.png",
+      "bytes": 8009059,
+      "sha256": "3e3d177711e2c3be3c27480801b155a9e1072a2f999977fecdbfaea937b6df27",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0301.png",
+      "bytes": 7980803,
+      "sha256": "aea5cff88cb33106d30b4847f72833e71ca93eaf4b32f8f4120df06c44233ba7",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0302.png",
+      "bytes": 7916328,
+      "sha256": "4e06e9ae7220659f68ec56fc5a239f2d6a83379f3b7f4f76ecae972eea42d714",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0303.png",
+      "bytes": 7868303,
+      "sha256": "1913f0ee4b90333ef94ae54c006b76c1d32fb305e11c73ae949dfdc9c5567e7f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0304.png",
+      "bytes": 7819293,
+      "sha256": "d1fee1e9893bd6e6f096b51b96d163d7ca7d7b6c2e17a32fe2c46a7363452b0f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0305.png",
+      "bytes": 7778752,
+      "sha256": "5bd2424fb886d05de25ecf02256fed2f033296f147c6f1e4cded61123a81fa98",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0306.png",
+      "bytes": 7761843,
+      "sha256": "94cb0381d82c303a4c56a38f62bb2d3ecfeba14c682bdc4e3c2e98a982dea0ec",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0307.png",
+      "bytes": 7731182,
+      "sha256": "fb24eda80e19f7cbbc899495f3b95cb6ce20b1429b48a8c543b3f8a2871772fe",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0308.png",
+      "bytes": 7704027,
+      "sha256": "ee22a4e077216123f4f45c0f0a5f2a5d5cee0be2f7071d6c7413034ae49346d1",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0309.png",
+      "bytes": 7667954,
+      "sha256": "c02fee12c1ace8e67fc1fce219584a644f32f8aba6a1a9f2213745b99d6de47f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0310.png",
+      "bytes": 7653754,
+      "sha256": "468b4b7d2ab34642368f9f4f2a75b738b1e4fc21058e2047e2ece946c5ba3af4",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0311.png",
+      "bytes": 7652396,
+      "sha256": "aa12a7478a68610eb8bbbedb4ff20d986986443e890503af7f68965437863df3",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0312.png",
+      "bytes": 7651384,
+      "sha256": "fd78a99736b304f57e2d0820c5b0cc2a5aadb769d40096b90b21e75ffc5e5f71",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0313.png",
+      "bytes": 7652166,
+      "sha256": "cb342a819ccc369baacc94fd6860de9f36d8b75e76ef57920107d40a9756cef9",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0314.png",
+      "bytes": 7649651,
+      "sha256": "be7b327521f0b5d41d2628b0002662283799fbe79565d73eb9285d0149be7b70",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0315.png",
+      "bytes": 7648416,
+      "sha256": "edad3886e204ae353534f9271bec2791e65f2a1d086637ca8f3432a2242ad6c5",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0316.png",
+      "bytes": 7646472,
+      "sha256": "7da1a9d6935a54f50a093e8b2fe71ff88992a6e628d1bf4c6beab4b540cf8028",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0317.png",
+      "bytes": 7648752,
+      "sha256": "2cba2b1c253f41000efdd989e5b428383d43d849e14da037813cd9329f1c6bc8",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0318.png",
+      "bytes": 7652886,
+      "sha256": "e24b0b4f04e5b80ddc2ac635f5af6e0e6fe25b79552b2b043936a0427a44f411",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0319.png",
+      "bytes": 7655285,
+      "sha256": "3b51242e5f79bf087bbc6a56aefcaec05d67150ef3860e9b8eadbe63116bd0e7",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0320.png",
+      "bytes": 7651018,
+      "sha256": "0734ca4bd081c7574ddf8f4939dec0500da6dfd8b1ed980103e9e2a5907b0925",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0321.png",
+      "bytes": 7647243,
+      "sha256": "6b0064ffd2c3bbd99fae7b2632656e12075fe46b6aa2b23f49fcac02db25bf0a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0322.png",
+      "bytes": 7650852,
+      "sha256": "2064e2c42a5a0efe71cc7bc56d9d2a4d48a7fd99cd6d25f481bfa4598495bbbc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0323.png",
+      "bytes": 7652680,
+      "sha256": "20cd44ac47a0649c8a97fce2547a4a2ab8f4270442859238d62b19b89384b034",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0324.png",
+      "bytes": 7655047,
+      "sha256": "9b0d1a8895a2cf1da7b51ef52f49c58b9397f8d36bd590e8a7951e7e49555224",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0325.png",
+      "bytes": 7653838,
+      "sha256": "83da54b202a5f73d610793177ed8f2e1a8de9e41e75c239c4efbafd718a06840",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0326.png",
+      "bytes": 7654838,
+      "sha256": "f0b1be73e4e3d3994c739cbb3bbf207ced881a5934bb677fad0d905a071a8456",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0327.png",
+      "bytes": 7655291,
+      "sha256": "e03c2182b76047c08246e198bc2005db3b50214dde265b4aa0a88371122faca8",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0328.png",
+      "bytes": 7655940,
+      "sha256": "ba6baec0fbcf1187ce3f22a400e833566bdecaa9bf4aae6208763767a249dab5",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0329.png",
+      "bytes": 7655104,
+      "sha256": "71bd660721e67442570aad363ace8956a3ca0875d8137a0c98a45efed6ded854",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0330.png",
+      "bytes": 7655817,
+      "sha256": "221e56c14ac618111d39d65114638b8db205b1ad7e3ab452f6569dbbfa65da97",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0331.png",
+      "bytes": 7653364,
+      "sha256": "37e0a71c53da2696b140f4b3ecc0f30e0af91cc8dd4a9a0ee4f696512f3e5904",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0332.png",
+      "bytes": 7653134,
+      "sha256": "1028968320f63e54942224588c0f6393769d053c5ca617fb49312f072d31c24b",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0333.png",
+      "bytes": 7656550,
+      "sha256": "95ec7f8c2e060512b38b8847c5fa2183e31951274927c11a0e51d689bc4a50d8",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0334.png",
+      "bytes": 7657631,
+      "sha256": "7d49f0488fae56de761b087b1ebb8183160dea9ff39576e5c932bbf05d74c41d",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0335.png",
+      "bytes": 7656676,
+      "sha256": "b3c4582ebdebccbd525bdc50accef3cef23cbe0afa0c675b5751093ce7262bc2",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0336.png",
+      "bytes": 7656916,
+      "sha256": "616c2351479cdf33b62620551da4a31ee45e95418860078f36c60039f101fdb9",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0337.png",
+      "bytes": 7654000,
+      "sha256": "39fb3895b985cedfb3fff0be12d3d5e427e5157eb854e4ecd5541872c4477bae",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0338.png",
+      "bytes": 7659114,
+      "sha256": "d904f4b09496d9df1e42b7911f4cffc5f68119e9b1dd86dc954206946f3540aa",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0339.png",
+      "bytes": 7658161,
+      "sha256": "19332e22f478bae5741c2c3dcae8040fd65eebaa16037a8b1c746cd9fd57ba27",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0340.png",
+      "bytes": 7658615,
+      "sha256": "12525da654a469d9b5dcb48481c0ca289e57f306359ba5aadf86b12cec816830",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0341.png",
+      "bytes": 7660570,
+      "sha256": "57af82f01fef7466fa3a90f8e5ff07a2a564f43f4a3d969747fdab41ada9ed6f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0342.png",
+      "bytes": 7657320,
+      "sha256": "982c617a12c85b9fc686ce2e717de767bf283a6b0273dceb87d4e9be272879bc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0343.png",
+      "bytes": 7654748,
+      "sha256": "7f1673052910c284c742093ff29fa836e385fa75ebdfa6a07660d17a293032ea",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0344.png",
+      "bytes": 7654423,
+      "sha256": "0a82806a1e57e260b903d3beca2d98c24df955c423216df4a37014f02532ed7a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0345.png",
+      "bytes": 7661384,
+      "sha256": "bbfd71072881cca4b3bf926486e061b387831ef2ceb414791427e17a61cde805",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0346.png",
+      "bytes": 7662196,
+      "sha256": "b13d818729c1e8ab8ec0eb02052a7be87e78d67b448cb43eb29e3c6ff0ab77bc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0347.png",
+      "bytes": 7661953,
+      "sha256": "a5adc676e7e3694c5373e70c1ccf5d48f4072234b60be74399f6ce020cb3ae79",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0348.png",
+      "bytes": 7664591,
+      "sha256": "73a993ff77310bb77ec522edabcf852621cc504bf889e35906cbe46ba48f642e",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0349.png",
+      "bytes": 7664603,
+      "sha256": "1be23b417e5c861d5a3ae4d1f6cc7cd045d430d6553f150279ad727f1e6bb322",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0350.png",
+      "bytes": 7664112,
+      "sha256": "0fe34d37895b6aadd2de14ad950a56d8861a5354393ac9a3f946c16ed14d7d06",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0351.png",
+      "bytes": 7666457,
+      "sha256": "a7b7cd23d679cbc4eee4bcfe5962b370d923ab2a3e6adced99d56763bfb04051",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0352.png",
+      "bytes": 7665637,
+      "sha256": "0d3a323ef142952bf58e22c254fa22bfc76895037416988e7a9549005e368ac3",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0353.png",
+      "bytes": 7669430,
+      "sha256": "a568700581483474ee3b3c45cbf36d2003c20e58c7bacf8d070e1e36c10d91ff",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0354.png",
+      "bytes": 7667514,
+      "sha256": "27ff3b205248435776ace759e30ee127fc578354ace7f2a63de3c77fea7dd9bf",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0355.png",
+      "bytes": 7667062,
+      "sha256": "e52e7f0e395c604f0cb2359a6339231d8679fd5e8ac6b3b09181086d1a2622dd",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0356.png",
+      "bytes": 7662664,
+      "sha256": "be1ab4998ec785fcb19b0321d760c37920231d5ff381edb0a51c02c4da66958a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0357.png",
+      "bytes": 7664422,
+      "sha256": "05e18e87d8a9e16e9c0b553965a27156499724271886fb58eb01aaf45e7916ba",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0358.png",
+      "bytes": 7668675,
+      "sha256": "8356c67d18a594a3f9abbe4c76bde35cd7f40c8d2de33f0ba63d2edb8863b10d",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0359.png",
+      "bytes": 7670324,
+      "sha256": "043d4e98a585abe8e71e912f22c5557970e925a48266103978f7bc4433a9315f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0360.png",
+      "bytes": 7669297,
+      "sha256": "ce27278f7973e0f67c8bd4b19563e403ca0e31f687b16b6be82ef12a96e61123",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0361.png",
+      "bytes": 7665891,
+      "sha256": "65f00a4b05415e28ad21fe4de8e6f9c76d2445eedf9db80654b2f9a996287b56",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0362.png",
+      "bytes": 7671777,
+      "sha256": "4ec0ffe0127f63026f8e2ca9a8e96a2248da5863a5b290a67b0d844191b0e477",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0363.png",
+      "bytes": 7673071,
+      "sha256": "69dcff60e49c946faf489975478f212c23eb5ae3843a11e9016fb220ec6e5828",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0364.png",
+      "bytes": 7673090,
+      "sha256": "8e0c94db3818ddf060aa67ef785c1068178e69ca67353bed081d233bc27f31ad",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0365.png",
+      "bytes": 7671368,
+      "sha256": "48c0a2bce3a0db5bfe07748ac6ca46a3e8ee0257555e78f8485d89ab6370e5dc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0366.png",
+      "bytes": 7668725,
+      "sha256": "1ffea3f175ff9bf177146ffad5df77b6a44ffb9cd370e422dbf1f8c44834671d",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0367.png",
+      "bytes": 7673998,
+      "sha256": "563e3da2ef8504102f1804aa7b6b1cc334d2e57cf744832b5c5f8528bcfdbedc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0368.png",
+      "bytes": 7673894,
+      "sha256": "96faa58b253804f48ab158fb0694b0ddfc50857dfd323ecff0756c7ee19c91be",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0369.png",
+      "bytes": 7678741,
+      "sha256": "5d477881be8fa4573bb20c50c8cb9f843f0c498d016690d9af35d5ec1261d332",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0370.png",
+      "bytes": 7677797,
+      "sha256": "2a15a7e7225819b723270e09e15722b9265383dadc96770374f0f35fc972bd08",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0371.png",
+      "bytes": 7676942,
+      "sha256": "081bf43972c639626a527eca93e6c9589f593067d65942a5d2a67941a2e76782",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0372.png",
+      "bytes": 7679043,
+      "sha256": "74f0f3072a8102c2af639c800fb74b67af768a0c61c5781f360df9f22d61b22a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0373.png",
+      "bytes": 7680336,
+      "sha256": "9e9baca3e50b71a0efcffeb1e9b6cc902d787568dbc61194470bd09296d15516",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0374.png",
+      "bytes": 7681392,
+      "sha256": "dd2e966932102f8e942fca43b666a974779584263c3817d4e761db0ee61672f6",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0375.png",
+      "bytes": 7682065,
+      "sha256": "e96a7a5251b816b3321807c9371afa1e3bd6faf77a291ff44e66b485e518c241",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0376.png",
+      "bytes": 7679741,
+      "sha256": "4f1091fd0e8803a4ccf686f4fd8769af23f171d3c992db12ed6a9648088e349f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0377.png",
+      "bytes": 7677846,
+      "sha256": "a145985a94313104bba1f5ee96ed031bbcb4be9aedf0c56d92b8b81b4315c7d7",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0378.png",
+      "bytes": 7679292,
+      "sha256": "3264ad2121de34caf3aff1393c7691fa94c262ff94aab5e72793cad92204b377",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0379.png",
+      "bytes": 7683077,
+      "sha256": "d894fc50a490d71e28daf6439caf94e8dd481543f3826fc4399bda19611a9616",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0380.png",
+      "bytes": 7686760,
+      "sha256": "7f75fdf98c5b8367c1b58a2358f7e10cae9e1d65ab4eeebe2f268fd194293c43",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0381.png",
+      "bytes": 7686758,
+      "sha256": "f38c34db23ccfe8305f78b58d969b42029a52fba412a29140ac11567d8c373fa",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0382.png",
+      "bytes": 7687148,
+      "sha256": "8ebacce180dd89085b4dc9db9b72b277273b91b36fc5beed60701842f34deb99",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0383.png",
+      "bytes": 7687399,
+      "sha256": "b56cfbe666677493f98e5d5f05602e65ed8182ea4d6bbd72eb51df7403764991",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0384.png",
+      "bytes": 7688178,
+      "sha256": "fc7a5bd3ee6324cf217c49a19066057163ffe5249f3c7c72f0a12a1cfc5f0813",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0385.png",
+      "bytes": 7690815,
+      "sha256": "44c9125e26a19e7a2261c86c124fc5f26a117f5c0580e8118e84ea4d17ccf5b7",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0386.png",
+      "bytes": 7690056,
+      "sha256": "5f90a17b8d9a303a243410439d539e9c0ae85b12e10839aee0aafc6a48184c91",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0387.png",
+      "bytes": 7692686,
+      "sha256": "49be875bd665479b12ba524fcf6b0ebf73eab218a958e740b78477f1dcd780c8",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0388.png",
+      "bytes": 7691839,
+      "sha256": "85c03352e8e074bf48f16aa25ac738e113c83707d7ddca6c02b3134cda528bce",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0389.png",
+      "bytes": 7692364,
+      "sha256": "fc8b2138ebe463602a14d9230ddd23a9bbce0a67f0549cc1a147dfc7150926a0",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0390.png",
+      "bytes": 7692931,
+      "sha256": "6846454f6ec39a37a13a0853b0970500adf1c6ba84dcca0a0ec8a3ef72fafecc",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0391.png",
+      "bytes": 7693913,
+      "sha256": "40baf065b1580e3739d206a6355307302ce218f16c8859fe95e88fbd09e73b33",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0392.png",
+      "bytes": 7694534,
+      "sha256": "ae2f85328fa8ce3e4d1fc8ba45f72a5d58b523a6acecefed0598d2f89af5ae25",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0393.png",
+      "bytes": 7697406,
+      "sha256": "75308dae6be248c33223196395332a2dd3198ec2e8f4cdcd66e53bb011193f47",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0394.png",
+      "bytes": 7696485,
+      "sha256": "995661d14c0d3b7736159d57709e68ea3601596a91a3af8d9b0bf82aa7c73785",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0395.png",
+      "bytes": 7697121,
+      "sha256": "0a32ad3e011ada62710c27e1d91bf6772fc838df00491f0699c3cdd2d0329632",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0396.png",
+      "bytes": 7698235,
+      "sha256": "43b5848633e2d26dfb075f8c1c3c9028b1d0beed06b394fa460cb8f5ce1bed47",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0397.png",
+      "bytes": 7697699,
+      "sha256": "15f08b2e5c1bbb2235150e8f3683c1015848f291a0850a0701812c615e1c63c3",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0398.png",
+      "bytes": 7701298,
+      "sha256": "66b6210bc61f2522bcca12a6fad0fa98938b6be2f6e9766ddd0e2b63d66c2bef",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0399.png",
+      "bytes": 7702969,
+      "sha256": "9065f0b0edad1c54d344e384f4dff07e789808c64ff1d4a612bffcfcccb77b23",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0400.png",
+      "bytes": 7703340,
+      "sha256": "b015690ee44ae13dabbae6258b5fd0fbfb53c335fa11401597b8f52cc51e1d54",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0401.png",
+      "bytes": 7701622,
+      "sha256": "ea11255f648d0400f20f3428b79601e5b48c797d23f26c2b47b83168bc17eab5",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0402.png",
+      "bytes": 7701477,
+      "sha256": "1caa66fb2f72fb16d2090a77b1f31ad4750b4fa8a7318b5a1623e2e25a9c514b",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0403.png",
+      "bytes": 7703080,
+      "sha256": "ecdf7170003401b522f45a9c093d347b0e1789bd808bc6610c648d0d6bb5c0b4",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0404.png",
+      "bytes": 7706006,
+      "sha256": "7122d3ad34655f51ccb128618089cb1c180384cc015c16b94ec6170df76887db",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0405.png",
+      "bytes": 7706867,
+      "sha256": "8e10c74b54a5b79d27b3a9c9a88bf52e9b46232b31740077c335ac2b0f074782",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0406.png",
+      "bytes": 7707025,
+      "sha256": "ab836deb0a172212b1ad3b1ca290b2d486d120b99ebd753c3fdf967dfd14d41f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0407.png",
+      "bytes": 7708179,
+      "sha256": "968ab86f7c5fdc2cea5526bce2e505e1331a4384ef3388d2a2202fe4c64be92f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0408.png",
+      "bytes": 7708310,
+      "sha256": "8c318f4f303868f75b13a16f703506c28f00af07f84ca55742f2ef78e6fcd5d0",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0409.png",
+      "bytes": 7710451,
+      "sha256": "93dd3e429bb9198abd66575ab00670f3b6c02efdfd8be3f468be96e4d2ecc93a",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0410.png",
+      "bytes": 7708612,
+      "sha256": "7fa9c6a0191bf8e097354f6cd75a247a782d8b8886596abd97102ac6de0fe9a1",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0411.png",
+      "bytes": 7710036,
+      "sha256": "a1673122663c6424f235dcf0fedea8237be28ae2d1d2319d6534ff2f77c76323",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0412.png",
+      "bytes": 7709891,
+      "sha256": "bd36bdc43a114a57158704dec2e22af9ed08045bcd9ca9903ef53676b4ab85e5",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0413.png",
+      "bytes": 7710500,
+      "sha256": "d5fc6170899a5b478107658a7defdf192b95ce47ffa7535f3ff7f33f6ec24652",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0414.png",
+      "bytes": 7709995,
+      "sha256": "f131cd30dd059a9451658d1c527a3a022438568abbe0e1482dfca40e99afc268",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0415.png",
+      "bytes": 7710334,
+      "sha256": "d54d340b1885fb27f54692969ea67fdaa3f9fce9ce21e931e5c63d5b4df095b1",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0416.png",
+      "bytes": 7708915,
+      "sha256": "5ccc39f69c49c0bbc5cf2f88091bcffe4f5a6a4a2bbd020ca7d3c0d0d50b9653",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0417.png",
+      "bytes": 7711235,
+      "sha256": "ba37555cd45df70b768def10b5e2738e622cb1be5ce9554bb36147faeca2a1af",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0418.png",
+      "bytes": 7710885,
+      "sha256": "8d717ae5718435c15a0ba7e3518c426645dadde263f03fb013d8d52c36306a95",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0419.png",
+      "bytes": 7711357,
+      "sha256": "c52b883c1c332238d7c00c5c0fe48f608ee962de2d6c8416fa86bbc9b74589f9",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0420.png",
+      "bytes": 7712504,
+      "sha256": "9754c829bfa37dcd2ceda9be02468f653f88a3546c25e4fab95110c0c159a7c4",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0421.png",
+      "bytes": 7714159,
+      "sha256": "15259ac608e861d51f4e2c74098a186e014c9446f38159c05c7f15016b55fe3f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0422.png",
+      "bytes": 7712148,
+      "sha256": "bc3a52a98da61d5a784e528adf479d7baa093338183f533b245f1e9c42be5fda",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0423.png",
+      "bytes": 7713622,
+      "sha256": "60c261f27a6874fcfa6c3cf5add2801910eaf43eb802ee2d1b14bf2eefebef25",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0424.png",
+      "bytes": 7713490,
+      "sha256": "31a5b185e58666dd0f6f759255113514cb2a509561d669c7261ee21fc4e12d00",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0425.png",
+      "bytes": 7713603,
+      "sha256": "41797f526a30e4064a6af25dfbe9075978f8aa7efcdcec8c765fc5404da7b3d5",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0426.png",
+      "bytes": 7714264,
+      "sha256": "6a6b3521e91a489a37b788e94969501c43d3390cb8d638b6b879263416525384",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0427.png",
+      "bytes": 7713251,
+      "sha256": "bfc31bdcf564a3b0dd3831d635f46bed81cdbfc220fc577103173b81a50b031e",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0428.png",
+      "bytes": 7713489,
+      "sha256": "22412e791d06245f32b633275387867d61cb8713de91b3e243e6a80b7d503d3c",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0429.png",
+      "bytes": 7713241,
+      "sha256": "7e7be52d5ff8a7a02cab3da5e7a07fffcc0960437d44962785e3a059ffae278f",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0430.png",
+      "bytes": 7714101,
+      "sha256": "783a3fae98c5f972896af4001245f7252d4c52d704b59f6a380ad84cc485f9f9",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0431.png",
+      "bytes": 7713670,
+      "sha256": "273c81fb0f6a23b25a75b95cfc1dcb16d3d161b39911d6b0c29772a0e9baf587",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "04_render/shot_03/frame_0432.png",
+      "bytes": 7713414,
+      "sha256": "1c9b4c03b6a81e68dbd12e6642fb36c3ba8f6e19906129c33be519a70642c16d",
+      "category": "04_render/shot_03",
+      "role": "Final 16-bit RGB PNG frame 1920x1080"
+    },
+    {
+      "path": "05_edit/EDL_18s.csv",
+      "bytes": 2196,
+      "sha256": "47fad16d429ff3e9830f54f8b025cf1c72c80196c561d6d1a3b363fbc1b51e5e",
+      "category": "05_edit",
+      "role": "Edit project support (EDL, graphic, README)"
+    },
+    {
+      "path": "05_edit/README.md",
+      "bytes": 4240,
+      "sha256": "64c579c8e8b191aa66cf992ae8a36719c8b9a4673788a61886c5cd3fe9547769",
+      "category": "05_edit",
+      "role": "Edit project support (EDL, graphic, README)"
+    },
+    {
+      "path": "05_edit/WARMISLE_18s_edit.blend",
+      "bytes": 101510,
+      "sha256": "535597b04882c65bf1e4db6b60f6367463be85fe5914ae78843fef809e91937c",
+      "category": "05_edit",
+      "role": "Editable Blender VSE edit project"
+    },
+    {
+      "path": "05_edit/graphics/title_end.png",
+      "bytes": 54958,
+      "sha256": "c0854666899b5214272a16c6f2fa2a1f63db63f5f12cf37c8d917e40f0860c91",
+      "category": "05_edit",
+      "role": "Edit project support (EDL, graphic, README)"
+    },
+    {
+      "path": "05_edit/graphics/title_open.png",
+      "bytes": 55490,
+      "sha256": "1021f07f16b4d27b6b92562d6d5d4de9d0db8a60aca0ab13bd08703984326e0f",
+      "category": "05_edit",
+      "role": "Edit project support (EDL, graphic, README)"
+    },
+    {
+      "path": "06_audio/MIX_NOTES.md",
+      "bytes": 6272,
+      "sha256": "9c7c7aa2c30c4d38a3d3bce5947e7c16869b2554e7a5814051a62212819a9574",
+      "category": "06_audio",
+      "role": "Audio master support / documentation"
+    },
+    {
+      "path": "06_audio/S02_WATER_FOLEY_NOTES.md",
+      "bytes": 6473,
+      "sha256": "89387be073968ee1d7417f57d0ac9824d7c79e3810baaf1ad399fe0393ee7340",
+      "category": "06_audio",
+      "role": "Audio master support / documentation"
+    },
+    {
+      "path": "06_audio/WARMISLE_18s_mix_v1.wav",
+      "bytes": 5184044,
+      "sha256": "2c2bc9cb4e6c4da2e7e7aaa076d705fd03bb9297fe32f055f5fd39593056fa14",
+      "category": "06_audio",
+      "role": "Final 18 s audio master 48 kHz/24-bit stereo"
+    },
+    {
+      "path": "06_audio/reference/lookdev_audio_3s_v05.wav",
+      "bytes": 864044,
+      "sha256": "70de7d3c3eb453f5cddf4f2762a82918f4827ce3c11dedabe34b9b7664232d48",
+      "category": "06_audio",
+      "role": "Audio master support / documentation"
+    },
+    {
+      "path": "06_audio/s02_water_foley_7s_v1.wav",
+      "bytes": 2016044,
+      "sha256": "7951b9d88c3c17cb7ee107168cc4ba5f4ae7fcd5dfd75d5a70ae6d6b3e19f9a7",
+      "category": "06_audio",
+      "role": "Audio master support / documentation"
+    },
+    {
+      "path": "06_audio/source/music_bed_ai_raw.wav",
+      "bytes": 2996460,
+      "sha256": "6922998d002e34d23cbcc948e82f3af4e3d8baa0a74a833c6fc2ffe7a84224ea",
+      "category": "06_audio",
+      "role": "AI-generated audio source draft"
+    },
+    {
+      "path": "06_audio/source/s03_lid_ai_raw.wav",
+      "bytes": 887004,
+      "sha256": "5b6aa378300b74bbc4c300ae106b012a76f99eb58a1638cdc38961f01ba69906",
+      "category": "06_audio",
+      "role": "AI-generated audio source draft"
+    },
+    {
+      "path": "06_audio/source/sfx_ai_v1.wav",
+      "bytes": 1256388,
+      "sha256": "873985da9099a3952be801b9fb0b5dc3bf44100a0b591055bc5501db365d8ee3",
+      "category": "06_audio",
+      "role": "AI-generated audio source draft"
+    },
+    {
+      "path": "06_audio/stems/ambient_pad_18s.wav",
+      "bytes": 5184044,
+      "sha256": "7cadf7829bd7b5619fae0fe04ed781cea36a847fdf9f275a940b2b58c48b8568",
+      "category": "06_audio",
+      "role": "Audio stem 18 s 48 kHz/24-bit stereo"
+    },
+    {
+      "path": "06_audio/stems/music_bed_18s.wav",
+      "bytes": 5184044,
+      "sha256": "cd7377cbae9e244f4a514648ae1c7b5edee301f64f97c122f7d733cf692483c8",
+      "category": "06_audio",
+      "role": "Audio stem 18 s 48 kHz/24-bit stereo"
+    },
+    {
+      "path": "06_audio/stems/s02_water_foley_aligned.wav",
+      "bytes": 5184044,
+      "sha256": "07f0141e3dee11a1d52962ee4d1baad9d26042ff911d5c372f42c033b03f14c2",
+      "category": "06_audio",
+      "role": "Audio stem 18 s 48 kHz/24-bit stereo"
+    },
+    {
+      "path": "06_audio/stems/s03_lid_foley_aligned.wav",
+      "bytes": 5184044,
+      "sha256": "92e13327978d2654a08b59990acf49ee531ebb28aa45c1cee676c59398283912",
+      "category": "06_audio",
+      "role": "Audio stem 18 s 48 kHz/24-bit stereo"
+    },
+    {
+      "path": "06_audio/tools/build_full_mix.py",
+      "bytes": 7858,
+      "sha256": "015c4fdc3b4183edc5c07f5f73bba00bf0c175d7461faae6229ef17183d308f6",
+      "category": "06_audio",
+      "role": "Audio build/inspection tool"
+    },
+    {
+      "path": "06_audio/tools/design_log.txt",
+      "bytes": 1618,
+      "sha256": "29769d988066f9b8c683aa9e6c89a2125860dc78c08d6937ea50214540c36914",
+      "category": "06_audio",
+      "role": "Audio build/inspection tool"
+    },
+    {
+      "path": "06_audio/tools/design_s02_water_foley.py",
+      "bytes": 12195,
+      "sha256": "71763a9b101443deb81f9e5a837ab0749eeb90be9cdc395e1993d8efbacd5d9a",
+      "category": "06_audio",
+      "role": "Audio build/inspection tool"
+    },
+    {
+      "path": "06_audio/tools/inspect_wav.py",
+      "bytes": 1272,
+      "sha256": "9fbaf0e6daa343699178634cb409497e9251ff03dd0ad6d76439fb93e5b9b6af",
+      "category": "06_audio",
+      "role": "Audio build/inspection tool"
+    },
+    {
+      "path": "07_output/WARMISLE_poster_1080p.jpg",
+      "bytes": 251955,
+      "sha256": "59049420830c4a4e32dfd750a8915d42663fe3cc50321acab508ce8a177d0712",
+      "category": "07_output",
+      "role": "Poster frame 1080p JPEG"
+    },
+    {
+      "path": "07_output/WARMISLE_thermos_ad_18s_1080p24_v1.mp4",
+      "bytes": 13862626,
+      "sha256": "55274ce8077c1d77f84891554fdd2d2a5bb5e2354efb61c7647e1748be471127",
+      "category": "07_output",
+      "role": "Final film 18 s 1080p24 H.264/AAC"
+    },
+    {
+      "path": "08_preview/README.md",
+      "bytes": 2227,
+      "sha256": "df25bbdd9c9639e269aa276e56ea706082b693cfa0d66e7fc99d4229a55fe56c",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/contact_sheet_S01.png",
+      "bytes": 1774149,
+      "sha256": "0016ef17532a8be5e2acb98e52969adea80aa1295f25c42ab8e6001184713011",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/contact_sheet_S02.png",
+      "bytes": 1965591,
+      "sha256": "d8f2e7ae8794dc9dc0c476895768f69d28305888e798be2f6f1a0ac5233f00cf",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/contact_sheet_S03.png",
+      "bytes": 1799478,
+      "sha256": "617ac8dec67e4f0d2f1fde8235ba9bea89a86aff2b1093147555eb6802ae291c",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/contact_sheet_all.png",
+      "bytes": 1552458,
+      "sha256": "6ce7fd5396e4b467e7e9172a76aa47c464a5c00e4c4c6fb683037f084c32ad27",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/preview_S01.mp4",
+      "bytes": 155325,
+      "sha256": "8579d8cfb77dfecc41083d1c997442ecc0f571afaa4b8c1189ccca57c86ba97a",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/preview_S02.mp4",
+      "bytes": 248913,
+      "sha256": "20c2f40a4dcef28191c1b80f89c120bbc48c2726588aa152c63b74377b0a6ea1",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/preview_S03.mp4",
+      "bytes": 202143,
+      "sha256": "5a7101a01982e57874465be994245e0b7947dec03bce5485b5685a7b86dd90dd",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/same_frame_compare_S01_f060.png",
+      "bytes": 1014562,
+      "sha256": "60940964225665bbbc00f02dd98c32f9aeb2fdf6e655c1d20662777ebd39d21e",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "08_preview/same_frame_compare_S02_f200.png",
+      "bytes": 702382,
+      "sha256": "ee287054820774f919ade1e9b3116a64192c052504e285ff9dc2cb4bc51d029f",
+      "category": "08_preview",
+      "role": "Preview (contact sheet / low-bitrate clip / same-frame compare)"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14971,
+      "sha256": "b68c2bee2b5ede1da1696a6764773c7b321d12176928b5647e007e2809519029",
+      "category": "root",
+      "role": "Delivery README / acceptance mapping"
+    },
+    {
+      "path": "rights/AI_DISCLOSURE.md",
+      "bytes": 2902,
+      "sha256": "4b99c85a64680115234eb274a35c51ceb81d67e5a7cbd0b4f9729867ae78bf3a",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "rights/ASSET_LICENSES.csv",
+      "bytes": 3924,
+      "sha256": "1abb65298b9c78433cf825050cc22aa0541af3aff3bab8bf8df411043fcee1a3",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "rights/CONTRACT_ANNEX_DELIVERABLES.md",
+      "bytes": 6243,
+      "sha256": "2e057b148d3b576b85981779ee920ddce627a3fcb06b67c89bbb37dbdae3626d",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "rights/FONT_OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "rights/LICENSE_AND_RIGHTS.md",
+      "bytes": 5339,
+      "sha256": "32fbf583faa5a9d82791e44e7d461e8f4478d1b9e6d10eef4151d06ae8277f5b",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "rights/MUSIC_AUDIO_RIGHTS.md",
+      "bytes": 2398,
+      "sha256": "7dc92aa7075deeeb0250851b0e4d442c7c37e26947886353cdf5a3b0049367c6",
+      "category": "rights",
+      "role": "Rights, license, AI disclosure, contract annex"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 3270,
+      "sha256": "69a3d48c47e2b2d5758b331acf33d6c567974e8469ca692cf3505634b9f58074",
+      "category": "root",
+      "role": "Shot list (frames, cameras, action, audio, overlays)"
+    },
+    {
+      "path": "verify/audio_report.txt",
+      "bytes": 743,
+      "sha256": "161b0ee24ef3042e799905e99f5264b73e45a4433bb20d0c8f6568b7a816057c",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/blend_check.txt",
+      "bytes": 2363,
+      "sha256": "ac974b4226902da9cc08be8826a01dc92eda92488237217b28b93b5a280ba06e",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/edit_check.txt",
+      "bytes": 2058,
+      "sha256": "f9568d65c3de6d0009ba115f7deda3908f63d845f41cfe02ec7752789a33a79f",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/ffprobe.txt",
+      "bytes": 960,
+      "sha256": "031791d21df2a9d439eb7d8aaa17ce0a96a553a9b4a497e8bc9a9ff88048d2b5",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/frames_check.txt",
+      "bytes": 568,
+      "sha256": "ad839422185b7a63b86ebd2f646a18179d56783e030289b599ad8c64ed109657",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/previews_report.txt",
+      "bytes": 636,
+      "sha256": "d9e4bbdc53d7b40677e5eecd5855852337ecaf55b903061999837716a2eee295",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/render_log_excerpt.txt",
+      "bytes": 5281,
+      "sha256": "90167f1247b7f10752a6149e872f7f34bb943efd07ed225ca70c91e4cd2b2cef",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/same_frame_diff.txt",
+      "bytes": 530,
+      "sha256": "62516986dba42c1309c5fcc0d47426a72876bf1dd60eee87edb8b65ab9cc620e",
+      "category": "verify",
+      "role": "QA / verification record"
+    },
+    {
+      "path": "verify/video_report.txt",
+      "bytes": 1173,
+      "sha256": "216a821027505062e7f30d557b564b8b4b46237cfa8cdccce786fd0ab48b20db",
+      "category": "verify",
+      "role": "QA / verification record"
+    }
+  ]
+}

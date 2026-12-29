@@ -1,0 +1,31 @@
+WARMISLE_BA039_18s_v1.0/
+  01_project/
+    scripts/
+      (14 files)
+  02_assets/
+    fonts/
+      (3 files)
+  03_cache/
+  04_render/
+    shot_01/
+      (120 files)
+    shot_02/
+      (168 files)
+    shot_03/
+      (144 files)
+  05_edit/
+    graphics/
+      (2 files)
+  06_audio/
+    reference/
+      (1 files)
+    source/
+      (3 files)
+    stems/
+      (4 files)
+    tools/
+      (4 files)
+  07_output/
+  08_preview/
+  rights/
+  verify/

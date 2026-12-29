@@ -1,0 +1,4 @@
+同帧渲染核对（原始 16-bit PNG 转 8-bit RGB vs 成片 H.264 解码帧）
+注：H.264 为 YUV420 有损编码，PSNR 为编码+色域转换后的合理差异；VSE 叠加字标帧另含设计上的标题层。
+S02_f200_raw_vs_mp4: {"ssim_all": "0.993243", "psnr_avg_dB": "45.138746", "rgb_mae_8bit": 1.258, "rgb_rmse_8bit": 1.567}
+S01_f060_raw_vs_edit_vs_mp4: {"ssim_all": "0.982587", "psnr_avg_dB": "29.452007", "rgb_mae_8bit": 2.278, "rgb_rmse_8bit": 12.279, "psnr_vs_edit": "47.139394", "ssim_vs_edit": "0.994599"}

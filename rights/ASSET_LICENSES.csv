@@ -1,0 +1,26 @@
+category,asset_id,description,source_or_creation,author_or_tool,license_or_status,commercial_use,notes
+3D_MODEL,THERMOS_SET,保温杯+杯盖+不锈钢水壶+台面+背景+灯具+相机,程序化建模,BA-039 scripts (th_models.py/th_stage.py),Original work,Yes,No third-party meshes
+3D_MODEL,FX_Water_Body,闭合流形杯内水体,程序化建模+Shape Key,th_fx.py,Original work,Yes,Keyframed WaterLevel 0.100-0.156 m
+3D_MODEL,FX_Steam_Plume,体积水汽域,程序化网格+体积材质,th_fx.py + th_materials.py,Original work,Yes,Procedural volume no external VDB
+3D_MODEL,FX_Condensation_Drops,340颗内壁冷凝水珠,程序化几何,th_fx.py,Original work,Yes,Static geometry
+3D_MODEL,FX_LastDrop_01-03,收尾3滴水滴,程序化球体+关键帧,th_fx.py/th_anim.py,Original work,Yes,
+MATERIAL,MAT_Water_Real,写实白开水（Principled BSDF+Volume Absorption）,程序化节点,th_materials.py,Original work,Yes,No textures
+MATERIAL,MAT_Vol_BlockSteam,体积水汽材质,程序化节点,th_materials.py,Original work,Yes,
+MATERIAL,Steel/Body/Table/Backdrop/Lid etc.,不锈钢/杯身/台面/背景等材质,程序化节点,th_materials.py,Original work,Yes,No third-party materials
+FONT,NotoSerifSC-SemiBold.otf,中文衬线标题字,Google/Adobe Noto CJK,Noto CJK Project,SIL Open Font License 1.1,Yes,License in FONT_OFL.txt
+FONT,NotoSansSC-VF.ttf,中文黑体字,Google/Adobe Noto CJK,Noto CJK Project,SIL Open Font License 1.1,Yes,License in FONT_OFL.txt
+GRAPHIC,title_open.png,片头字标“暖屿 WARMISLE 把温度留在这一杯”,PIL+Noto,work/make_graphics.py,Original layout,Yes,RGBA 1920x1080
+GRAPHIC,title_end.png,片尾字标, PIL+Noto,work/make_graphics.py,Original layout,Yes,RGBA 1920x1080
+AUDIO,stems/music_bed_18s.wav,18s氛围音乐床,Doubao text_to_audio_plus AI + original edit,BA-039 audio / text_to_audio_plus,AI-generated; no third-party song or lyrics,Yes,Prompt generic ambient; 16.864s source extended to 18s
+AUDIO,stems/ambient_pad_18s.wav,原创合成pad,Doubao numpy synthesis,work/audio/build_full_mix.py,Original work,Yes,No samples
+AUDIO,stems/s02_water_foley_aligned.wav,7s倒水拟音,Doubao text_to_audio_plus AI draft (sfx_ai_v1.wav) + original numpy post-design,BA-039 audio / 06_audio/tools/design_s02_water_foley.py,AI-generated base + original processing; no third-party recordings,Yes,No external recordings; user-approved sound
+AUDIO,stems/s03_lid_foley_aligned.wav,杯盖落座/旋转/咔哒拟音,Doubao text_to_audio_plus AI + alignment,BA-039 audio,AI-generated; no third-party recordings,Yes,4.906s source aligned to 12.12s
+AUDIO,WARMISLE_18s_mix_v1.wav,18s终混,original mix of above stems,work/audio/build_full_mix.py,Original mix,Yes,48k 24-bit stereo -18.3 LUFS
+VIDEO,07_output/WARMISLE_thermos_ad_18s_1080p24_v1.mp4,18s终版成片,Blender Cycles render + VSE + FFmpeg,BA-039 pipeline,Original production,Yes,432 frames 24fps 1080p
+PROJECT,01_project/thermos_ad.blend,三镜Blender工程,procedural build,01_project/scripts/build.py,Original production,Yes,No external linked assets (fonts packed)
+PROJECT,05_edit/WARMISLE_18s_edit.blend,VSE后期工程,script build,01_project/scripts/build_edit_vse.py,Original production,Yes,References frames/audio relative
+SOFTWARE,Blender 5.3.1,3D/渲染/VSE,blender.org,Blender Foundation,GPL (tool only),Yes,Tool not distributed as part of outputs
+SOFTWARE,FFmpeg 9.0.2 / imageio-ffmpeg,编码/测量,ffmpeg.org / imageio-ffmpeg wheel,FFmpeg project,LGPL/GPL (tool only),Yes,Tool only
+EXCLUDED,text_to_music output,18s钢琴ambient,Blocked by platform copyright similarity check,Not used,,No,Not retried and not included
+EXCLUDED,third-party stocks,图片/视频/音乐/采样,None used,None,,Not applicable,No stock assets in project
+BRAND,暖屿 WARMISLE,自拟演示品牌,Original project naming,BA-039,Self-created demo brand; no trademark search performed,Yes for this spot,Not affiliated with any existing brand

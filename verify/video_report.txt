@@ -1,0 +1,17 @@
+=== 成片技术核验 ===
+file: C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\07_output\WARMISLE_thermos_ad_18s_1080p24_v1.mp4
+bytes: 13862626
+sha256: 55274ce8077c1d77f84891554fdd2d2a5bb5e2354efb61c7647e1748be471127
+major_brand     : isom
+encoder         : Lavf63.1.102
+Duration: 00:00:18.00, start: 0.000000, bitrate: 6161 kb/s
+Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 5856 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+encoder         : Lavc63.1.102 libx264
+Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 298 kb/s (default)
+parsed: video_codec=h264 profile=h264 (High) (avc1 / 0x31637661) pix_fmt=yuv420p res=1920x1080 fps=24 duration_s=18.0 video_bitrate_kbps=5856 audio_bitrate_kbps=298 audio_rate=48000 audio_ch=stereo
+decoded_video_frames: 432 (expected 432)
+decoded_video_duration_s: 18.0
+decode_errors: none
+decoded_audio_duration_s: 18.0
+checks: {"res_1920x1080": true, "fps_24": true, "frames_432": true, "duration_18s": true, "video_h264": true, "audio_aac": true, "pix_fmt_yuv420p": true}
+PASS=True

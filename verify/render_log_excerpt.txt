@@ -1,0 +1,97 @@
+=== render_all_final.log ===
+[17:38:57] RUNNER START
+[17:38:57] CHUNK START S01a S01 1-60 spp=24
+[17:46:37] CHUNK END S01a exit=0
+[17:46:37] CHUNK START S01b S01 61-120 spp=24
+[17:53:41] CHUNK END S01b exit=0
+[17:53:41] CHUNK START S02a S02 121-204 spp=32
+[18:08:07] CHUNK END S02a exit=0
+[18:08:07] CHUNK START S02b S02 205-288 spp=32
+[18:28:15] CHUNK END S02b exit=0
+[18:28:15] CHUNK START S03a S03 289-360 spp=24
+[18:44:31] CHUNK END S03a exit=0
+[18:44:31] CHUNK START S03b S03 361-432 spp=24
+[18:54:17] CHUNK END S03b exit=0
+[18:54:17] RUNNER DONE
+
+=== render_final.log (tail 80 lines) ===
+[18:44:23] frame 0359 frame_0359.png 7.24s size=7670324
+[18:44:30] frame 0360 frame_0360.png 7.14s size=7669297
+[18:44:30] === S03 DONE rendered=72 total=968.9s (13.46s/frame avg)
+[18:44:34] === S03 361-432 frames 72 spp=24 res=1920x1080 depth=16bit denoise=OIDN -> shot_03
+[18:44:46] frame 0361 frame_0361.png 11.59s size=7665891
+[18:44:53] frame 0362 frame_0362.png 7.16s size=7671777
+[18:45:00] frame 0363 frame_0363.png 7.12s size=7673071
+[18:45:07] frame 0364 frame_0364.png 7.33s size=7673090
+[18:45:15] frame 0365 frame_0365.png 7.73s size=7671368
+[18:45:23] frame 0366 frame_0366.png 7.59s size=7668725
+[18:45:30] frame 0367 frame_0367.png 7.54s size=7673998
+[18:45:37] frame 0368 frame_0368.png 7.41s size=7673894
+[18:45:45] frame 0369 frame_0369.png 7.45s size=7678741
+[18:45:52] frame 0370 frame_0370.png 7.40s size=7677797
+[18:46:00] frame 0371 frame_0371.png 7.40s size=7676942
+[18:46:07] frame 0372 frame_0372.png 7.33s size=7679043
+[18:46:14] frame 0373 frame_0373.png 7.43s size=7680336
+[18:46:22] frame 0374 frame_0374.png 7.23s size=7681392
+[18:46:29] frame 0375 frame_0375.png 7.33s size=7682065
+[18:46:36] frame 0376 frame_0376.png 7.27s size=7679741
+[18:46:44] frame 0377 frame_0377.png 7.49s size=7677846
+[18:46:51] frame 0378 frame_0378.png 7.40s size=7679292
+[18:46:59] frame 0379 frame_0379.png 7.28s size=7683077
+[18:47:06] frame 0380 frame_0380.png 7.36s size=7686760
+[18:47:13] frame 0381 frame_0381.png 7.28s size=7686758
+[18:47:20] frame 0382 frame_0382.png 7.26s size=7687148
+[18:47:28] frame 0383 frame_0383.png 7.19s size=7687399
+[18:47:35] frame 0384 frame_0384.png 7.27s size=7688178
+[18:47:42] frame 0385 frame_0385.png 7.24s size=7690815
+[18:47:49] frame 0386 frame_0386.png 7.21s size=7690056
+[18:47:57] frame 0387 frame_0387.png 7.24s size=7692686
+[18:48:04] frame 0388 frame_0388.png 7.25s size=7691839
+[18:48:11] frame 0389 frame_0389.png 7.46s size=7692364
+[18:48:19] frame 0390 frame_0390.png 7.32s size=7692931
+[18:48:26] frame 0391 frame_0391.png 7.27s size=7693913
+[18:48:33] frame 0392 frame_0392.png 7.47s size=7694534
+[18:48:41] frame 0393 frame_0393.png 7.39s size=7697406
+[18:48:48] frame 0394 frame_0394.png 7.65s size=7696485
+[18:48:57] frame 0395 frame_0395.png 8.38s size=7697121
+[18:49:12] frame 0396 frame_0396.png 14.71s size=7698235
+[18:49:23] frame 0397 frame_0397.png 11.35s size=7697699
+[18:49:34] frame 0398 frame_0398.png 11.51s size=7701298
+[18:49:49] frame 0399 frame_0399.png 14.33s size=7702969
+[18:50:00] frame 0400 frame_0400.png 11.58s size=7703340
+[18:50:12] frame 0401 frame_0401.png 11.89s size=7701622
+[18:50:24] frame 0402 frame_0402.png 12.11s size=7701477
+[18:50:36] frame 0403 frame_0403.png 11.88s size=7703080
+[18:50:49] frame 0404 frame_0404.png 12.27s size=7706006
+[18:50:59] frame 0405 frame_0405.png 10.42s size=7706867
+[18:51:06] frame 0406 frame_0406.png 7.34s size=7707025
+[18:51:14] frame 0407 frame_0407.png 7.40s size=7708179
+[18:51:21] frame 0408 frame_0408.png 7.41s size=7708310
+[18:51:28] frame 0409 frame_0409.png 7.31s size=7710451
+[18:51:36] frame 0410 frame_0410.png 7.31s size=7708612
+[18:51:43] frame 0411 frame_0411.png 7.22s size=7710036
+[18:51:50] frame 0412 frame_0412.png 7.19s size=7709891
+[18:51:58] frame 0413 frame_0413.png 7.39s size=7710500
+[18:52:05] frame 0414 frame_0414.png 7.28s size=7709995
+[18:52:12] frame 0415 frame_0415.png 7.47s size=7710334
+[18:52:20] frame 0416 frame_0416.png 7.50s size=7708915
+[18:52:27] frame 0417 frame_0417.png 7.24s size=7711235
+[18:52:34] frame 0418 frame_0418.png 7.26s size=7710885
+[18:52:42] frame 0419 frame_0419.png 7.37s size=7711357
+[18:52:49] frame 0420 frame_0420.png 7.39s size=7712504
+[18:52:56] frame 0421 frame_0421.png 7.22s size=7714159
+[18:53:04] frame 0422 frame_0422.png 7.42s size=7712148
+[18:53:11] frame 0423 frame_0423.png 7.29s size=7713622
+[18:53:19] frame 0424 frame_0424.png 7.47s size=7713490
+[18:53:26] frame 0425 frame_0425.png 7.13s size=7713603
+[18:53:35] frame 0426 frame_0426.png 8.87s size=7714264
+[18:53:42] frame 0427 frame_0427.png 7.89s size=7713251
+[18:53:50] frame 0428 frame_0428.png 7.91s size=7713489
+[18:53:59] frame 0429 frame_0429.png 8.25s size=7713241
+[18:54:07] frame 0430 frame_0430.png 8.64s size=7714101
+[18:54:16] frame 0431 frame_0431.png 8.81s size=7713670
+[18:54:16] skip frame_0432.png (exists 7421800 B)
+[18:54:16] === S03 DONE rendered=71 total=582.1s (8.20s/frame avg)
+[18:55:00] === S03 432 frames 1 spp=24 res=1920x1080 depth=16bit denoise=OIDN -> shot_03
+[18:55:15] frame 0432 frame_0432.png 15.02s size=7713414
+[18:55:15] === S03 DONE rendered=1 total=15.0s (15.03s/frame avg)

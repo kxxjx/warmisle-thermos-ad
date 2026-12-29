@@ -1,0 +1,11 @@
+=== 08_preview 小样核验 ===
+preview_S01.mp4: bytes=155325 dur=5.000 expected=5.0 res=854x480 overall_bitrate_kbps=248
+preview_S02.mp4: bytes=248913 dur=7.000 expected=7.0 res=854x480 overall_bitrate_kbps=284
+preview_S03.mp4: bytes=202143 dur=6.000 expected=6.0 res=854x480 overall_bitrate_kbps=269
+contact_sheet_S01.png: exists=True bytes=1774149
+contact_sheet_S02.png: exists=True bytes=1965591
+contact_sheet_S03.png: exists=True bytes=1799478
+contact_sheet_all.png: exists=True bytes=1552458
+same_frame_compare_S02_f200.png: exists=True bytes=702382
+same_frame_compare_S01_f060.png: exists=True bytes=1014562
+PASS=True

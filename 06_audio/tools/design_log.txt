@@ -1,0 +1,27 @@
+source 44100 (308700, 2) dur 7.0 peak 0.96966552734375
+bubble pops: 758
+processed peak dBFS -3.34
+  0.0-0.5 s stereoRMS   -inf dB peak   -inf dB
+  0.5-1.0 s stereoRMS   -inf dB peak   -inf dB
+  1.0-1.5 s stereoRMS  -25.0 dB peak   -3.3 dB
+  1.5-2.0 s stereoRMS  -22.3 dB peak   -3.3 dB
+  2.0-2.5 s stereoRMS  -19.7 dB peak   -3.3 dB
+  2.5-3.0 s stereoRMS  -18.5 dB peak   -3.3 dB
+  3.0-3.5 s stereoRMS  -17.8 dB peak   -3.3 dB
+  3.5-4.0 s stereoRMS  -17.8 dB peak   -3.3 dB
+  4.0-4.5 s stereoRMS  -17.5 dB peak   -3.3 dB
+  4.5-5.0 s stereoRMS  -22.1 dB peak   -3.3 dB
+  5.0-5.5 s stereoRMS  -32.8 dB peak   -7.9 dB
+  5.5-6.0 s stereoRMS  -28.2 dB peak   -3.3 dB
+  6.0-6.5 s stereoRMS  -28.4 dB peak   -3.3 dB
+  6.5-7.0 s stereoRMS  -36.2 dB peak   -6.3 dB
+brightness trend (stereo RMS bands 80-400 / 400-2000 / 2000-8000 Hz, centroid):
+  1.5-2.0 s low  41.2 mid  48.9 high  59.6 | high-low  18.4 cen  5584 Hz
+  2.0-2.5 s low  38.0 mid  53.4 high  58.6 | high-low  20.6 cen  5149 Hz
+  2.5-3.0 s low  35.6 mid  54.7 high  58.2 | high-low  22.7 cen  6157 Hz
+  3.0-3.5 s low  41.5 mid  55.5 high  61.1 | high-low  19.6 cen  5570 Hz
+  3.5-4.0 s low  40.1 mid  53.5 high  61.1 | high-low  21.0 cen  5518 Hz
+  4.0-4.5 s low  37.6 mid  51.7 high  60.6 | high-low  22.9 cen  5678 Hz
+  4.5-5.0 s low  31.5 mid  47.3 high  55.2 | high-low  23.8 cen  6423 Hz
+wrote C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\work\audio\s02_water_foley_7s_v1.wav 2016044
+wrote C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\work\audio\lookdev_audio_3s_v05.wav 864044

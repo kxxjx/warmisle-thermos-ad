@@ -1,0 +1,42 @@
+=== WARMISLE BA-039 .blend hygiene & pack check ===
+=== BEFORE ===
+file: C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\01_project\thermos_ad.blend (747317 bytes)
+blender: 5.3.1
+scene: ThermosAd_Warmisle  frames 1-432  fps 24/1.0  res 1920x1080 @100%
+engine: CYCLES  samples=64  adaptive=True
+color: sRGB / AgX / look=AgX - Medium High Contrast  exposure=-1.100000023841858  gamma=1.0
+camera: active=CAM_S01
+marker: S01 frame=1 camera=CAM_S01
+marker: S02 frame=121 camera=CAM_S02
+marker: S03 frame=289 camera=CAM_S03
+objects=88  meshes=65  curves=7  materials=18  actions=73  collections=9
+active animation objects: 71
+libraries=0  images=0  fonts=3  sounds=0
+font: Bfont Regular                packed=False filepath=<builtin>
+font: Noto Sans SC Thin            packed=False filepath=//..\02_assets\fonts\NotoSansSC-VF.ttf
+font: Noto Serif SC SemiBold       packed=False filepath=//..\02_assets\fonts\NotoSerifSC-SemiBold.otf
+missing external libraries: none
+packed font: Noto Sans SC Thin
+packed font: Noto Serif SC SemiBold
+orphans_purge removed: 0
+saved compressed: C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\01_project\thermos_ad.blend
+removed stale backup: C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\01_project\thermos_ad.blend1
+=== AFTER REOPEN ===
+file: C:\Users\16049\Doubao\chats\2026-12-26\new-chat-9\保温杯广告_BA039\01_project\thermos_ad.blend (22022228 bytes)
+blender: 5.3.1
+scene: ThermosAd_Warmisle  frames 1-432  fps 24/1.0  res 1920x1080 @100%
+engine: CYCLES  samples=64  adaptive=True
+color: sRGB / AgX / look=AgX - Medium High Contrast  exposure=-1.100000023841858  gamma=1.0
+camera: active=CAM_S01
+marker: S01 frame=1 camera=CAM_S01
+marker: S02 frame=121 camera=CAM_S02
+marker: S03 frame=289 camera=CAM_S03
+objects=88  meshes=65  curves=7  materials=18  actions=73  collections=9
+active animation objects: 71
+libraries=0  images=0  fonts=3  sounds=0
+font: Bfont Regular                packed=False filepath=<builtin>
+font: Noto Sans SC Thin            packed=True filepath=//..\02_assets\fonts\NotoSansSC-VF.ttf
+font: Noto Serif SC SemiBold       packed=True filepath=//..\02_assets\fonts\NotoSerifSC-SemiBold.otf
+missing external libraries: none
+render output path: /tmp\  file_format=PNG  media_type=IMAGE
+DONE

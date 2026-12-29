@@ -1,0 +1,23 @@
+=== VSE edit project check (from build_edit_vse) ===
+=== WARMISLE VSE edit build ===
+[18:55:41] strip SHOT_S01_hero ch1 frames 1-120 elements=120 duration=120 final_start=1 final_end=121
+[18:55:42] strip SHOT_S02_pour ch1 frames 121-288 elements=168 duration=168 final_start=121 final_end=289
+[18:55:42] strip SHOT_S03_lid ch1 frames 289-432 elements=144 duration=144 final_start=289 final_end=433
+[18:55:42] title strips: OPEN 1-121 alpha=0.0  END 384-433
+[18:55:42] muted stem AUD_STEM_WATER_S02 ch4 frame_start=1 duration=432
+[18:55:42] muted stem AUD_STEM_LID_S03 ch5 frame_start=1 duration=432
+[18:55:42] muted stem AUD_STEM_MUSIC_BED ch6 frame_start=1 duration=432
+[18:55:42] muted stem AUD_STEM_AMBIENT_PAD ch7 frame_start=1 duration=432
+[18:55:42] saved edit project .\05_edit\WARMISLE_18s_edit.blend (101510 bytes)
+[18:55:42] reopened: scene=WARMISLE_18s_EDIT frames 1-432 fps=24/1.0 res=1920x1080 strips=10
+[18:55:42]   ch1 SHOT_S01_hero          IMAGE 1-120 muted=False dir=//..\04_render\shot_01\ first=frame_0001.png
+[18:55:42]   ch1 SHOT_S02_pour          IMAGE 121-288 muted=False dir=//..\04_render\shot_02\ first=frame_0121.png
+[18:55:42]   ch1 SHOT_S03_lid           IMAGE 289-432 muted=False dir=//..\04_render\shot_03\ first=frame_0289.png
+[18:55:42]   ch2 TITLE_OPEN             IMAGE 1-120 muted=False dir=//graphics\ first=title_open.png
+[18:55:42]   ch2 TITLE_END              IMAGE 384-432 muted=False dir=//graphics\ first=title_end.png
+[18:55:42]   ch3 AUD_MIX_MASTER         SOUND 1-432 muted=False sound=//..\06_audio\WARMISLE_18s_mix_v1.wav
+[18:55:42]   ch4 AUD_STEM_WATER_S02     SOUND 1-432 muted=True sound=//..\06_audio\stems\s02_water_foley_aligned.wav
+[18:55:42]   ch5 AUD_STEM_LID_S03       SOUND 1-432 muted=True sound=//..\06_audio\stems\s03_lid_foley_aligned.wav
+[18:55:42]   ch6 AUD_STEM_MUSIC_BED     SOUND 1-432 muted=True sound=//..\06_audio\stems\music_bed_18s.wav
+[18:55:42]   ch7 AUD_STEM_AMBIENT_PAD   SOUND 1-432 muted=True sound=//..\06_audio\stems\ambient_pad_18s.wav
+[18:55:42] DONE

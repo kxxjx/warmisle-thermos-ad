@@ -1,0 +1,6 @@
+=== 04_render 帧完整性与格式检查 ===
+S01 shot_01: frames=120 expected=120 missing=none extra=none bad=none size_min=7612388 size_max=7742168
+S02 shot_02: frames=168 expected=168 missing=none extra=none bad=none size_min=7634477 size_max=8078094
+S03 shot_03: frames=144 expected=144 missing=none extra=none bad=none size_min=7646472 size_max=8009059
+total frames=432 (expected 432), format=1920x1080 16-bit RGB PNG, PASS=True
+notes: S02 test frames 0200-0202 rendered at 32 spp (same as S02 block); S03 frame 0432 re-rendered at 24 spp after final pass.

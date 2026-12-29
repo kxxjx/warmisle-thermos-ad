@@ -1,0 +1,75 @@
+{
+  "project": "WARMISLE 暖屿 保温杯 18s 商业广告 BA-039 / ClawHunt #4661",
+  "frame_range": [
+    1,
+    432
+  ],
+  "fps": 24,
+  "duration_s": 18.0,
+  "cache_type": "none_required_deterministic_procedural",
+  "explanation": "液体（闭合流形水体 + WaterLevel shape key）、水流（贝塞尔曲线 bevel_factor_end/bevel_depth）、水滴（关键帧小球）、水汽（体积材质 DensityScale/Drift 关键帧）均为关键帧/程序化节点驱动，可逐帧确定性复算；未使用 Mantaflow/粒子/刚体/布料等外部仿真缓存。",
+  "per_shot": {
+    "S01": {
+      "frames": [
+        1,
+        120
+      ],
+      "count": 120,
+      "water_level_range_m": [
+        0.1,
+        0.1
+      ],
+      "lid_rotation_range_deg": [
+        0.0,
+        0.0
+      ]
+    },
+    "S02": {
+      "frames": [
+        121,
+        288
+      ],
+      "count": 168,
+      "water_level_range_m": [
+        0.1,
+        0.156
+      ],
+      "lid_rotation_range_deg": [
+        0.0,
+        0.0
+      ]
+    },
+    "S03": {
+      "frames": [
+        289,
+        432
+      ],
+      "count": 144,
+      "water_level_range_m": [
+        0.156,
+        0.156
+      ],
+      "lid_rotation_range_deg": [
+        0.0,
+        1080.0
+      ]
+    }
+  },
+  "key_events": {
+    "S02_stream_lands_frame": 152,
+    "S02_stream_lands_time_s": 6.2917,
+    "S02_pour_end_frame": 228,
+    "S02_stream_off_frame": 253,
+    "S02_last_drops": [
+      260,
+      264,
+      267
+    ],
+    "S02_end_frame": 288,
+    "S03_lid_seat_frame": 311,
+    "S03_twist_start_frame": 311,
+    "S03_twist_end_frame": 385,
+    "S03_lid_click_time_s": 16.02,
+    "S03_end_frame": 432
+  }
+}

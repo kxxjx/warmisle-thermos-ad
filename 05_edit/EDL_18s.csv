@@ -1,0 +1,16 @@
+track_id,track_name,channel,strip_type,name,source,in_frame,out_frame_exclusive,start_s,end_s,duration_s,mute,blend,notes
+V1,PICTURE,1,IMAGE_SEQ,SHOT_S01_hero,04_render/shot_01/frame_0001.png .. frame_0120.png,1,121,0.000,5.000,5.000,no,REPLACE,f0120 end; relative path //../04_render/shot_01/
+V1,PICTURE,1,IMAGE_SEQ,SHOT_S02_pour,04_render/shot_02/frame_0121.png .. frame_0288.png,121,289,5.000,12.000,7.000,no,REPLACE,Includes 6.30 s stream-first-hit and 10.9-11.2 s last drops
+V1,PICTURE,1,IMAGE_SEQ,SHOT_S03_lid,04_render/shot_03/frame_0289.png .. frame_0432.png,289,433,12.000,18.000,6.000,no,REPLACE,Lid seats f311; twists 1080 deg to f385; end title in from f391
+V2,GRAPHICS,2,IMAGE,TITLE_OPEN,05_edit/graphics/title_open.png,1,121,0.000,5.000,5.000,no,ALPHA_OVER,"blend_alpha 0.0@1, 0.0@12, 1.0@30, 1.0@94, 0.0@112"
+V2,GRAPHICS,2,IMAGE,TITLE_END,05_edit/graphics/title_end.png,384,433,15.958,18.000,2.042,no,ALPHA_OVER,"blend_alpha 0.0@384, 0.0@391, 1.0@406, 1.0@432; stays visible to final frame"
+A1,AUDIO_MASTER,3,SOUND,AUD_MIX_MASTER,06_audio/WARMISLE_18s_mix_v1.wav,1,433,0.000,18.000,18.000,no,-,48kHz 24-bit stereo -18.3 LUFS true peak -1.8 dBFS
+A2,AUDIO_STEM,4,SOUND,AUD_STEM_WATER_S02,06_audio/stems/s02_water_foley_aligned.wav,1,433,0.000,18.000,18.000,yes,-,Muted reference stem; active water spans 5.00-12.00 s
+A3,AUDIO_STEM,5,SOUND,AUD_STEM_LID_S03,06_audio/stems/s03_lid_foley_aligned.wav,1,433,0.000,18.000,18.000,yes,-,Muted reference stem; aligns from 12.12 s
+A4,AUDIO_STEM,6,SOUND,AUD_STEM_MUSIC_BED,06_audio/stems/music_bed_18s.wav,1,433,0.000,18.000,18.000,yes,-,Muted reference stem
+A5,AUDIO_STEM,7,SOUND,AUD_STEM_AMBIENT_PAD,06_audio/stems/ambient_pad_18s.wav,1,433,0.000,18.000,18.000,yes,-,Muted reference stem
+MARKER,TIMELINE,0,MARKER,S01_HERO,-,1,1,0.000,0.000,0.000,-,-,Camera CAM_S01 bound
+MARKER,TIMELINE,0,MARKER,S02_POUR,-,121,121,5.000,5.000,0.000,-,-,Camera CAM_S02 bound
+MARKER,TIMELINE,0,MARKER,S03_LID_TWIST,-,289,289,12.000,12.000,0.000,-,-,Camera CAM_S03 bound
+MARKER,TIMELINE,0,MARKER,LID_CLICK,-,385,385,16.000,16.000,0.000,-,-,Aligns 16.02 s lids click
+MARKER,TIMELINE,0,MARKER,TITLE_END_IN,-,391,391,16.250,16.250,0.000,-,-,End title fade-in start

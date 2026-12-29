@@ -1,0 +1,12 @@
+=== 音频核验 ===
+mix: WARMISLE_18s_mix_v1.wav  bytes=5184044  channels=2  sample_width=3 bytes  rate=48000  frames=864000  duration_s=18.0000
+sample_peak_dbfs=-1.95  rms_dbfs=-24.36  clipped_samples=0
+sha256=2c2bc9cb4e6c4da2e7e7aaa076d705fd03bb9297fe32f055f5fd39593056fa14
+ebur128 I:         -18.3 LUFS
+ebur128 LRA:        14.3 LU
+ebur128 Peak:       -1.8 dBFS
+--- stems ---
+ambient_pad_18s.wav: ch=2 width=3 rate=48000 frames=864000 dur=18.0000 bytes=5184044
+music_bed_18s.wav: ch=2 width=3 rate=48000 frames=864000 dur=18.0000 bytes=5184044
+s02_water_foley_aligned.wav: ch=2 width=3 rate=48000 frames=864000 dur=18.0000 bytes=5184044
+s03_lid_foley_aligned.wav: ch=2 width=3 rate=48000 frames=864000 dur=18.0000 bytes=5184044
